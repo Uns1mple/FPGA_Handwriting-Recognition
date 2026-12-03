@@ -23,6 +23,10 @@ def write_kit(archive):
         data = (root/name).read_bytes()
         if name in images and hashlib.sha256(data).hexdigest() != hashes[Path(name).name]:
             raise ValueError(f"Published checksum differs: {name}")
+        if name in tools:
+            data = data.replace(b"\r\n", b"\n")
+            if name.endswith(".cmd"):
+                data = data.replace(b"\n", b"\r\n")
         add(archive, name, data)
     add(archive, "README.md", "# ESP32-CAM 数字识别烧录包\n\n"+steps.strip()+"\n\n[完整源码与排查说明]("+url+")\n")
     add(archive, "prebuilt/SHA256SUMS", "".join(hashes[Path(name).name]+"  "+Path(name).name+"\n" for name in images))
