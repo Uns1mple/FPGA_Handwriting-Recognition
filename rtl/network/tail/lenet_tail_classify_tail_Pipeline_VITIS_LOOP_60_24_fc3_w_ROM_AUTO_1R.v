@@ -9,8 +9,8 @@ module lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_24_fc3_w_ROM_AUTO_1R (
     reset, clk);
 
 parameter DataWidth = 8;
-parameter AddressWidth = 10;
-parameter AddressRange = 840;
+parameter AddressWidth = 9;
+parameter AddressRange = 504;
  
 input[AddressWidth-1:0] address0;
 input ce0;

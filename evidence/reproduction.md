@@ -1,14 +1,14 @@
-# v1.0.0 复现记录
+# v2.0.0 复现记录
 
-2026-12-03 在 Windows 上核对发布输入。FPGA 构建使用 Vivado 2022.2、XC7Z020-2CLG400，在独立目录从源码清单创建工程。仓库已包含本次使用的 HLS Verilog、ROM、定点常量及 dbg_hub 种子缓存。
+2026-12-03 从 0–5 手势数据完成训练和 INT8 导出，随后在独立目录用 Vitis HLS 和 Vivado 2022.2 构建并上板。
 
 | 检查 | 观测 |
 |---|---|
-| CAM6D | 独立目录的草图使用 Arduino esp32:esp32@2.0.9、esp32cam 板型编译成功，程序使用 358,681 字节，全局变量 27,488 字节。发布烧录镜像由原版固件四段按地址合并，并逐段比对 |
-| 实板记录回放 | 重新读取基线 CSV 和 SHA-256，LCD ID 7084、完整事务 20,736 位、收帧与换帧计数 10 → 15 → 20。实屏确认来自原实板验证 |
-| XSim 与屏幕 | 完整运行三帧，核对 2,352 个推理输入、30 个分数、1,152,000 个像素，以及坏 CRC 拒绝换帧。三张输出 PNG 与原版逐字节一致。见 [XSim 原始日志](reproduction/xsim.log) 和 [独立字符图比对日志](reproduction/glyphs.log) |
-| FPGA 实现 | 真实综合、布局布线、写出 bit 和 ltx。最终时序报告 WNS +3.997 ns、WHS +0.055 ns，SPI MISO setup +68.395 ns、hold +4.852 ns |
-| 配置区比对 | 新 bit 与实板基线的配置区均为 4,045,564 字节，逐字节相同，SHA-256 为 `318337ebdffdb5e41f3376d77453a5c9ad64fe3e0b4ed47e1c2ebd62ef0a4caf` |
-| DRC | 115 个普通警告，设计 DRC 无 Error 或 Critical Warning。Vivado 工具日志另有 Tcl Store、WebTalk 写权限和逐文件添加的性能提示 |
+| 训练与量化 | 原始留出照片 FP32 和 INT8 均为 302/324。见[模型与取景对照](model.md) |
+| Vitis HLS | 10 个输入包、60 个分数及 AXI-Stream 字节标记等逐项校验，C/RTL 协同仿真 PASS |
+| Vivado XSim | 核对三幅合成场景、2,352 个推理输入、18 个分数、1,152,000 个 LCD 像素，拒绝坏 CRC 包，检查右栏显示 0、4 和横杠 |
+| FPGA 实现 | 综合、布局布线完成并写出 bit/ltx。WNS +3.432 ns、WHS +0.057 ns。SPI MISO setup +69.109 ns、hold +4.495 ns |
+| DRC | 115 个设计警告。构建门限要求无 Error 和 Critical Warning。Vivado 工具日志另有本机 Tcl Store 和 WebTalk 权限提示 |
+| JTAG 和 ILA | 发布 bit/ltx 在 XC7Z020 上验证。LCD ID 7084，SPI 事务 20,736 位，完整收帧 11 → 20，LCD 换帧 10 → 20 |
 
-[完整 Vivado 日志（gzip）](reproduction/vivado.log.gz) · [最终时序](reproduction/timing.rpt) · [SPI setup](reproduction/spi_input_setup.rpt) · [SPI hold](reproduction/spi_input_hold.rpt) · [DRC](reproduction/drc.rpt) · [原实板记录](README.md)
+[Vitis HLS 日志](reproduction/hls.log.gz) · [XSim 日志](reproduction/xsim.log) · [字符比对日志](reproduction/glyphs.log) · [Vivado 日志](reproduction/vivado.log.gz) · [最终时序](reproduction/timing.rpt) · [DRC](reproduction/drc.rpt) · [实板结果](README.md)

@@ -13,8 +13,8 @@ module lenet_tail_scores_i_RAM_AUTO_1R1W (
     reset, clk);
 
 parameter DataWidth = 8;
-parameter AddressWidth = 4;
-parameter AddressRange = 10;
+parameter AddressWidth = 3;
+parameter AddressRange = 6;
  
 input[AddressWidth-1:0] address0;
 input ce0;

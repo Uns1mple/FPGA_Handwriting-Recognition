@@ -33,9 +33,9 @@ int main() {
             in_axis.write(beat);
         }
         TOP(in_axis, out_axis);
-        for (int c = 0; c < 10; ++c) {
+        for (int c = 0; c < MODEL_CLASSES; ++c) {
             Beat b = out_axis.read();
-            if (b.data != test_fc3[n*10+c] || b.last != (c==9) || b.keep != 1 || b.strb != 1) {
+            if (b.data != test_fc3[n*MODEL_CLASSES+c] || b.last != (c==MODEL_CLASSES-1) || b.keep != 1 || b.strb != 1) {
                 std::printf("Mismatch frame %d score %d\n", n, c);
                 return 1;
             }
@@ -44,6 +44,6 @@ int main() {
         if (!in_axis.empty() || !out_axis.empty()) return 1;
 #endif
     }
-    std::puts("TEST_PASS: ten packets, all 100 logits and final byte flags");
+    std::puts("TEST_PASS: ten packets, all 60 logits and final byte flags");
     return 0;
 }

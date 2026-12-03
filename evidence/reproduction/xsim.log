@@ -2,21 +2,21 @@
 # xsim v2022.2 (64-bit)
 # SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
 # IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
-# Start of session at: Thu Dec  3 15:34:06 2026
-# Process ID: 22484
-# Current directory: D:/FPGA_SPACE/tmp/release-acceptance/FPGA_Handwriting-Recognition/build/sim
+# Start of session at: Thu Dec  3 17:20:05 2026
+# Process ID: 49132
+# Current directory: D:/FPGA_SPACE/examples/camera_gesture_0_5/build/sim
 # Command line: xsim.exe -log live.log -mode tcl -source {xsim.dir/live/xsim_script.tcl}
-# Log file: D:/FPGA_SPACE/tmp/release-acceptance/FPGA_Handwriting-Recognition/build/sim/live.log
-# Journal file: D:/FPGA_SPACE/tmp/release-acceptance/FPGA_Handwriting-Recognition/build/sim\xsim.jou
+# Log file: D:/FPGA_SPACE/examples/camera_gesture_0_5/build/sim/live.log
+# Journal file: D:/FPGA_SPACE/examples/camera_gesture_0_5/build/sim\xsim.jou
 # Running On: DESKTOP-UCE68ON, OS: Windows, CPU Frequency: 3418 MHz, CPU Physical cores: 16, Host memory: 68494 MB
 #-----------------------------------------------------------
 source xsim.dir/live/xsim_script.tcl
 # xsim {live} -autoloadwcfg -runall
 Time resolution is 1 ps
 run -all
-TEST_PASS: 3 camera frames, 2352 CNN inputs, 30 real logits, 1152000 LCD pixels, both polarities, flat ROI and CRC rejection
-$finish called at time : 199212680 ns : File "D:/FPGA_SPACE/tmp/release-acceptance/FPGA_Handwriting-Recognition/tb/tb_live.sv" Line 32
-run: Time (s): cpu = 00:00:00 ; elapsed = 00:13:18 . Memory (MB): peak = 239.332 ; gain = 0.000
+TEST_PASS: 3 camera frames, 2352 CNN inputs, 18 real logits, 1152000 LCD pixels, both polarities, flat ROI and CRC rejection
+$finish called at time : 199212680 ns : File "D:/FPGA_SPACE/examples/camera_gesture_0_5/tb/tb_live.sv" Line 32
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:13:11 . Memory (MB): peak = 239.355 ; gain = 0.000
 exit
-INFO: xsimkernel Simulation Memory Usage: 16476 KB (Peak: 16476 KB), Simulation CPU Usage: 792296 ms
-INFO: [Common 17-206] Exiting xsim at Thu Dec  3 15:47:26 2026...
+INFO: xsimkernel Simulation Memory Usage: 16432 KB (Peak: 16432 KB), Simulation CPU Usage: 784437 ms
+INFO: [Common 17-206] Exiting xsim at Thu Dec  3 17:33:18 2026...

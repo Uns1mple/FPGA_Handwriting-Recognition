@@ -28,7 +28,7 @@ def write_kit(archive):
             if name.endswith(".cmd"):
                 data = data.replace(b"\n", b"\r\n")
         add(archive, name, data)
-    add(archive, "README.md", "# ESP32-CAM 数字识别烧录包\n\n"+steps.strip()+"\n\n[完整源码与排查说明]("+url+")\n")
+    add(archive, "README.md", "# ESP32-CAM 手势识别烧录包\n\n"+steps.strip()+"\n\n[完整源码与排查说明]("+url+")\n")
     add(archive, "prebuilt/SHA256SUMS", "".join(hashes[Path(name).name]+"  "+Path(name).name+"\n" for name in images))
 with NamedTemporaryFile(dir=out.parent, suffix=".tmp", delete=False) as temp:
     temp_path = Path(temp.name)

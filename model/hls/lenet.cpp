@@ -6,14 +6,14 @@ typedef ap_axis<8,0,0,0> Beat;
 typedef hls::stream<Beat> Stream;
 
 static void write_scores(const int8_t features[4704], Stream &out_axis) {
-    int8_t scores[10];
+    int8_t scores[MODEL_CLASSES];
     classify_tail(features, scores);
-    for (int i = 0; i < 10; ++i) {
+    for (int i = 0; i < MODEL_CLASSES; ++i) {
         Beat beat;
         beat.data = scores[i];
         beat.keep = 1;
         beat.strb = 1;
-        beat.last = i == 9;
+        beat.last = i == MODEL_CLASSES - 1;
         out_axis.write(beat);
     }
 }

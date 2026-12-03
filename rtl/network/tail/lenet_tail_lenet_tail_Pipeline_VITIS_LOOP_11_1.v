@@ -34,7 +34,7 @@ output   ap_done;
 output   ap_idle;
 output   ap_ready;
 input   out_axis_TREADY;
-output  [3:0] scores_i_address0;
+output  [2:0] scores_i_address0;
 output   scores_i_ce0;
 input  [7:0] scores_i_q0;
 output  [7:0] out_axis_TDATA;
@@ -65,10 +65,10 @@ reg    ap_block_pp0_stage0_11001;
 wire   [0:0] beat_last_V_fu_117_p2;
 reg   [0:0] beat_last_V_reg_143;
 wire   [63:0] i_cast_fu_112_p1;
-reg   [3:0] i_fu_56;
-wire   [3:0] add_ln11_fu_106_p2;
+reg   [2:0] i_fu_56;
+wire   [2:0] add_ln11_fu_106_p2;
 wire    ap_loop_init;
-reg   [3:0] ap_sig_allocacmp_i_1;
+reg   [2:0] ap_sig_allocacmp_i_1;
 reg    ap_block_pp0_stage0_01001;
 reg    ap_done_reg;
 wire    ap_continue_int;
@@ -137,7 +137,7 @@ always @ (posedge ap_clk) begin
         if (((icmp_ln11_fu_100_p2 == 1'd0) & (ap_enable_reg_pp0_iter0 == 1'b1))) begin
             i_fu_56 <= add_ln11_fu_106_p2;
         end else if ((ap_loop_init == 1'b1)) begin
-            i_fu_56 <= 4'd0;
+            i_fu_56 <= 3'd0;
         end
     end
 end
@@ -190,7 +190,7 @@ end
 
 always @ (*) begin
     if (((ap_loop_init == 1'b1) & (1'b0 == ap_block_pp0_stage0) & (1'b1 == ap_CS_fsm_pp0_stage0))) begin
-        ap_sig_allocacmp_i_1 = 4'd0;
+        ap_sig_allocacmp_i_1 = 3'd0;
     end else begin
         ap_sig_allocacmp_i_1 = i_fu_56;
     end
@@ -231,7 +231,7 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln11_fu_106_p2 = (ap_sig_allocacmp_i_1 + 4'd1);
+assign add_ln11_fu_106_p2 = (ap_sig_allocacmp_i_1 + 3'd1);
 
 assign ap_CS_fsm_pp0_stage0 = ap_CS_fsm[32'd0];
 
@@ -261,11 +261,11 @@ assign ap_enable_reg_pp0_iter0 = ap_start_int;
 
 assign ap_loop_exit_ready = ap_condition_exit_pp0_iter0_stage0;
 
-assign beat_last_V_fu_117_p2 = ((ap_sig_allocacmp_i_1 == 4'd9) ? 1'b1 : 1'b0);
+assign beat_last_V_fu_117_p2 = ((ap_sig_allocacmp_i_1 == 3'd5) ? 1'b1 : 1'b0);
 
 assign i_cast_fu_112_p1 = ap_sig_allocacmp_i_1;
 
-assign icmp_ln11_fu_100_p2 = ((ap_sig_allocacmp_i_1 == 4'd10) ? 1'b1 : 1'b0);
+assign icmp_ln11_fu_100_p2 = ((ap_sig_allocacmp_i_1 == 3'd6) ? 1'b1 : 1'b0);
 
 assign out_axis_TDATA = scores_i_q0;
 

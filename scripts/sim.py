@@ -34,7 +34,7 @@ run("xelab",["--timescale","1ns/1ps","-L","unisims_ver","tb_live","glbl","-s","l
 log=run("xsim",["live","-runall","-log","live.log"])
 if "TEST_PASS: 3 camera frames" not in log: raise RuntimeError(log[-2500:])
 scores=np.loadtxt(work/"scores.hex",dtype=str)
-scores=np.array([int(s,16) for s in scores],dtype=np.uint8).view(np.int8).reshape(3,10)
+scores=np.array([int(s,16) for s in scores],dtype=np.uint8).view(np.int8).reshape(3,6)
 out=ROOT/"output"
 out.mkdir(exist_ok=True)
 segments=["abcdef","bc","abdeg","abcdg","bcfg","acdfg","acdefg","abc","abcdefg","abcdfg"]

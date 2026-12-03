@@ -5,14 +5,14 @@
 // ==============================================================
 `timescale 1 ns / 1 ps
 
-module lenet_tail_mac_muladd_22s_15ns_23ns_36_4_1_DSP48_6(
+module lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1_DSP48_8(
     input clk,
     input rst,
     input ce,
-    input  [22 - 1:0] in0,
+    input  [23 - 1:0] in0,
     input  [15 - 1:0] in1,
     input  [23 - 1:0] in2,
-    output [36 - 1:0]  dout);
+    output [38 - 1:0]  dout);
 
 wire signed [25 - 1:0]     a;
 wire signed [18 - 1:0]     b;
@@ -44,7 +44,7 @@ assign dout = p_reg;
 
 endmodule
 `timescale 1 ns / 1 ps
-module lenet_tail_mac_muladd_22s_15ns_23ns_36_4_1(
+module lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1(
     clk,
     reset,
     ce,
@@ -69,7 +69,7 @@ output[dout_WIDTH - 1:0] dout;
 
 
 
-lenet_tail_mac_muladd_22s_15ns_23ns_36_4_1_DSP48_6 lenet_tail_mac_muladd_22s_15ns_23ns_36_4_1_DSP48_6_U(
+lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1_DSP48_8 lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1_DSP48_8_U(
     .clk( clk ),
     .rst( reset ),
     .ce( ce ),

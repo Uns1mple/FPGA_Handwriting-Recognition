@@ -6,7 +6,7 @@ module tb_live;
     wire pclk,de;
     lcd_top dut(.sys_clk(clk),.sys_rst_n(rst_n),.esp_spi_ready(1'b0),.esp_spi_miso(1'b0),.esp_uart_rx(1'b1),
                 .lcd_clk(pclk),.lcd_de(de),.lcd_rgb(bus_rgb));
-    reg [7:0] packets[0:466559], pixels[0:230399], inputs[0:2351], scores[0:29];
+    reg [7:0] packets[0:466559], pixels[0:230399], inputs[0:2351], scores[0:17];
     reg tstart=0,tdone=0,tvalid=0;
     reg [7:0] tdata=0;
     integer which=0,ni=0,ns=0;
@@ -22,13 +22,13 @@ module tb_live;
             which=n; ni=0; ns=0;
             for(integer c=0;c<60;c++) send_packet(n,c,0);
             wait(dut.swap_count==n+1);
-            if(ni!=784 || ns!=10 || dut.displayed_frame_id!=n+1) $fatal(1,"frame pairing");
+            if(ni!=784 || ns!=6 || dut.displayed_frame_id!=n+1) $fatal(1,"frame pairing");
             check_visible(n);
         end
         send_packet(0,0,1);
         repeat(30) @(negedge clk);
         if(dut.payload_crc_error_count!=1 || dut.swap_count!=3 || dut.frame_count!=3) $fatal(1,"CRC guard");
-        $display("TEST_PASS: 3 camera frames, 2352 CNN inputs, 30 real logits, 1152000 LCD pixels, both polarities, flat ROI and CRC rejection");
+        $display("TEST_PASS: 3 camera frames, 2352 CNN inputs, 18 real logits, 1152000 LCD pixels, both polarities, flat ROI and CRC rejection");
         $finish;
     end
     task send_packet(input integer f,c,corrupt);
@@ -46,7 +46,7 @@ module tb_live;
             ni++;
         end
         if(dut.network.score_valid) begin
-            if(dut.network.score !== scores[which*10+ns]) $fatal(1,"score %0d:%0d",which,ns);
+            if(ns>=6 || dut.network.score_last !== (ns==5) || dut.network.score !== scores[which*6+ns]) $fatal(1,"score %0d:%0d",which,ns);
             ns++;
         end
     end
@@ -55,7 +55,7 @@ module tb_live;
         reg [7:0] px;
         reg [23:0] expected;
         best=0;
-        for(integer c=1;c<10;c++) if($signed(scores[f*10+c])>$signed(scores[f*10+best])) best=c;
+        for(integer c=1;c<6;c++) if($signed(scores[f*6+c])>$signed(scores[f*6+best])) best=c;
         wait(dut.frame_start); @(negedge pclk); count=0;
         fp=$fopen($sformatf("scan_%0d.rgb",f),"wb");
         while(count<384000) begin

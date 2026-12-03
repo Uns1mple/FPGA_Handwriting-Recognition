@@ -8,9 +8,9 @@ module lenet_tail_classify_tail_fc3_b_ROM_AUTO_1R (
     address0, ce0, q0, 
     reset, clk);
 
-parameter DataWidth = 9;
-parameter AddressWidth = 4;
-parameter AddressRange = 10;
+parameter DataWidth = 8;
+parameter AddressWidth = 3;
+parameter AddressRange = 6;
  
 input[AddressWidth-1:0] address0;
 input ce0;

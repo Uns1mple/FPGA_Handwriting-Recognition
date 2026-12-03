@@ -16,6 +16,7 @@ module live_lenet(input wire clk,rst_n,start, input wire [7:0] image_byte,
     wire signed [7:0] score;
     reg signed [7:0] best;
     reg [3:0] cls, best_class;
+    localparam [3:0] LAST_CLASS = 4'd5;
     wire wins=cls==0 || score>best;
     always @(posedge clk) begin
         if (!rst_n) begin sending<=0; image_index<=0; done<=0; busy<=0; cls<=0; digit<=0; best_class<=0; best<=0; end
@@ -28,7 +29,7 @@ module live_lenet(input wire clk,rst_n,start, input wire [7:0] image_byte,
             end
             if (busy && score_valid) begin
                 if (wins) begin best<=score; best_class<=cls; end
-                if (score_last && cls==9) begin digit<=wins ? cls : best_class; done<=1; busy<=0; end
+                if (score_last && cls==LAST_CLASS) begin digit<=wins ? cls : best_class; done<=1; busy<=0; end
                 cls<=cls+1'b1;
             end
         end

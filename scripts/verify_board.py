@@ -39,6 +39,8 @@ def check(image, baseline):
         value=number(row,fields[0])
         values.update(displayed_digit=value&15, display_digit_enabled=bool(value&16))
         if values["lcd_id"]!=0x7084 or not values["image_ready_sync"]: raise ValueError(values)
+        if values["display_digit_enabled"] and values["displayed_digit"] > 5:
+            raise ValueError(f"Expected a gesture label from 0 through 5: {values}")
         snapshots.append(values)
     for a,b in zip(snapshots,snapshots[1:]):
         if any(a[k]>=b[k] for k in ("frame_count","swap_count","image_good_count")):

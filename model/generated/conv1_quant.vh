@@ -1,2 +1,2 @@
-`define CONV1_MULT 19595
+`define CONV1_MULT 18551
 `define CONV1_SHIFT 24

@@ -1,4 +1,4 @@
-Test scene 0 contrast 255 prediction 8 expected label 8
-Test scene 1 contrast 255 prediction 7 expected label 7
-Test scene 2 contrast 0 prediction 1 expected label 2
+Synthetic scene 0 contrast 171 prediction 0
+Synthetic scene 1 contrast 170 prediction 4
+Synthetic scene 2 contrast 0 prediction 5
 TEST_PASS: LCD capture and all 3 displayed result glyphs

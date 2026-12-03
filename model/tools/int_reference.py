@@ -3,7 +3,7 @@ import numpy as np
 NAMES = ("conv1", "conv2", "fc1", "fc2", "fc3")
 
 def integers(raw, params, trace=None):
-    # Input scale 1/127 maps raw MNIST bytes through round(raw*127/255).
+    # Input scale 1/127 maps raw grayscale bytes through round(raw*127/255).
     x = ((raw.astype(np.int32) * 127 + 127) // 255)[:, None]
     if trace is not None:
         trace["input"] = x.copy()

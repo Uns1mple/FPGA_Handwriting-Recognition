@@ -7,7 +7,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="lenet_tail_lenet_tail,hls_ip_2022_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-2,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=13.218500,HLS_SYN_LAT=326869,HLS_SYN_TPT=none,HLS_SYN_MEM=63,HLS_SYN_DSP=0,HLS_SYN_FF=12163,HLS_SYN_LUT=11264,HLS_VERSION=2022_2}" *)
+(* CORE_GENERATION_INFO="lenet_tail_lenet_tail,hls_ip_2022_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-2,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=13.218500,HLS_SYN_LAT=326485,HLS_SYN_TPT=none,HLS_SYN_MEM=63,HLS_SYN_DSP=0,HLS_SYN_FF=12156,HLS_SYN_LUT=11257,HLS_VERSION=2022_2}" *)
 
 module lenet_tail (
         ap_clk,
@@ -99,7 +99,7 @@ reg    ap_idle;
 (* fsm_encoding = "none" *) reg   [7:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
 reg    ap_ready;
-reg   [3:0] scores_i_address0;
+reg   [2:0] scores_i_address0;
 reg    scores_i_ce0;
 reg    scores_i_we0;
 wire   [7:0] scores_i_q0;
@@ -222,7 +222,7 @@ wire   [9:0] grp_classify_tail_fu_115_conv1_4_address2;
 wire    grp_classify_tail_fu_115_conv1_4_ce2;
 wire   [9:0] grp_classify_tail_fu_115_conv1_4_address3;
 wire    grp_classify_tail_fu_115_conv1_4_ce3;
-wire   [3:0] grp_classify_tail_fu_115_scores_address0;
+wire   [2:0] grp_classify_tail_fu_115_scores_address0;
 wire    grp_classify_tail_fu_115_scores_ce0;
 wire    grp_classify_tail_fu_115_scores_we0;
 wire   [7:0] grp_classify_tail_fu_115_scores_d0;
@@ -231,7 +231,7 @@ wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_ap_done;
 wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_ap_idle;
 wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_ap_ready;
 wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_out_axis_TREADY;
-wire   [3:0] grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_scores_i_address0;
+wire   [2:0] grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_scores_i_address0;
 wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_scores_i_ce0;
 wire   [7:0] grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_out_axis_TDATA;
 wire    grp_lenet_tail_Pipeline_VITIS_LOOP_11_1_fu_141_out_axis_TVALID;
@@ -299,8 +299,8 @@ end
 
 lenet_tail_scores_i_RAM_AUTO_1R1W #(
     .DataWidth( 8 ),
-    .AddressRange( 10 ),
-    .AddressWidth( 4 ))
+    .AddressRange( 6 ),
+    .AddressWidth( 3 ))
 scores_i_U(
     .clk(ap_clk),
     .reset(ap_rst_n_inv),

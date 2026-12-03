@@ -65,12 +65,12 @@ void dense(const int8_t *src, int8_t *dst, const int8_t *w, const int32_t *b,
     }
 }
 
-static void classify_tail(const int8_t conv1[4704], int8_t scores[10]) {
+static void classify_tail(const int8_t conv1[4704], int8_t scores[MODEL_CLASSES]) {
     int8_t p1[1176], c2[1600], p2[400], f1[120], f2[84];
     maxpool<6,28>(conv1, p1);
     convolution<14,6,16,0>(p1, c2, conv2_w, conv2_b, conv2_M, conv2_S);
     maxpool<16,10>(c2, p2);
     dense<400,120>(p2, f1, fc1_w, fc1_b, fc1_M, fc1_S, true);
     dense<120,84>(f1, f2, fc2_w, fc2_b, fc2_M, fc2_S, true);
-    dense<84,10>(f2, scores, fc3_w, fc3_b, fc3_M, fc3_S, false);
+    dense<84,MODEL_CLASSES>(f2, scores, fc3_w, fc3_b, fc3_M, fc3_S, false);
 }

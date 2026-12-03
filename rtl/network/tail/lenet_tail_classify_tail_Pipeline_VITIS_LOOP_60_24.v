@@ -34,16 +34,16 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-input  [8:0] sext_ln59_2;
-output  [3:0] scores_address0;
+input  [7:0] sext_ln59_2;
+output  [2:0] scores_address0;
 output   scores_ce0;
 output   scores_we0;
 output  [7:0] scores_d0;
-input  [3:0] zext_ln58_3;
+input  [2:0] zext_ln58_3;
 output  [6:0] f2_address0;
 output   f2_ce0;
 input  [7:0] f2_q0;
-input  [9:0] phi_mul312;
+input  [8:0] phi_mul312;
 
 reg ap_idle;
 reg scores_ce0;
@@ -74,17 +74,17 @@ wire   [0:0] icmp_ln60_fu_152_p2;
 reg    ap_condition_exit_pp0_iter0_stage0;
 wire    ap_loop_exit_ready;
 reg    ap_ready_int;
-wire   [9:0] fc3_w_address0;
+wire   [8:0] fc3_w_address0;
 reg    fc3_w_ce0;
 wire  signed [7:0] fc3_w_q0;
 wire    ap_block_pp0_stage0_11001;
-reg   [3:0] scores_addr_reg_310;
-reg   [3:0] scores_addr_reg_310_pp0_iter1_reg;
-reg   [3:0] scores_addr_reg_310_pp0_iter2_reg;
-reg   [3:0] scores_addr_reg_310_pp0_iter3_reg;
-reg   [3:0] scores_addr_reg_310_pp0_iter4_reg;
-reg   [3:0] scores_addr_reg_310_pp0_iter5_reg;
-reg   [3:0] scores_addr_reg_310_pp0_iter6_reg;
+reg   [2:0] scores_addr_reg_310;
+reg   [2:0] scores_addr_reg_310_pp0_iter1_reg;
+reg   [2:0] scores_addr_reg_310_pp0_iter2_reg;
+reg   [2:0] scores_addr_reg_310_pp0_iter3_reg;
+reg   [2:0] scores_addr_reg_310_pp0_iter4_reg;
+reg   [2:0] scores_addr_reg_310_pp0_iter5_reg;
+reg   [2:0] scores_addr_reg_310_pp0_iter6_reg;
 wire   [0:0] icmp_ln60_1_fu_184_p2;
 reg   [0:0] icmp_ln60_1_reg_329;
 reg   [0:0] icmp_ln60_1_reg_329_pp0_iter1_reg;
@@ -105,21 +105,21 @@ wire    ap_loop_init;
 reg   [6:0] i_fu_70;
 wire   [6:0] add_ln60_fu_158_p2;
 reg   [6:0] ap_sig_allocacmp_i_2;
-wire   [9:0] zext_ln60_1_fu_169_p1;
-wire   [9:0] add_ln62_fu_173_p2;
-wire  signed [35:0] trunc_ln7_3_fu_213_p1;
-wire   [35:0] grp_fu_285_p3;
+wire   [8:0] zext_ln60_1_fu_169_p1;
+wire   [8:0] add_ln62_fu_173_p2;
+wire  signed [36:0] trunc_ln7_3_fu_213_p1;
+wire   [36:0] grp_fu_285_p3;
 wire   [12:0] trunc_ln7_3_fu_213_p4;
-wire  signed [35:0] tmp_fu_228_p1;
+wire  signed [36:0] tmp_fu_228_p1;
 wire   [5:0] tmp_fu_228_p4;
-wire  signed [35:0] trunc_ln11_3_fu_243_p1;
+wire  signed [36:0] trunc_ln11_3_fu_243_p1;
 wire   [0:0] icmp_ln9_fu_222_p2;
 wire   [0:0] icmp_ln10_fu_237_p2;
 wire   [0:0] or_ln9_fu_260_p2;
 wire   [7:0] select_ln9_fu_252_p3;
 wire   [7:0] trunc_ln11_3_fu_243_p4;
 wire   [14:0] grp_fu_285_p1;
-wire   [22:0] grp_fu_285_p2;
+wire   [23:0] grp_fu_285_p2;
 reg    ap_done_reg;
 wire    ap_continue_int;
 reg    ap_done_int;
@@ -149,8 +149,8 @@ end
 
 lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_24_fc3_w_ROM_AUTO_1R #(
     .DataWidth( 8 ),
-    .AddressRange( 840 ),
-    .AddressWidth( 10 ))
+    .AddressRange( 504 ),
+    .AddressWidth( 9 ))
 fc3_w_U(
     .clk(ap_clk),
     .reset(ap_rst),
@@ -176,14 +176,14 @@ mac_muladd_8s_8s_22s_22_4_1_U67(
     .dout(grp_fu_275_p3)
 );
 
-lenet_tail_mac_muladd_22s_15ns_23ns_36_4_1 #(
+lenet_tail_mac_muladd_22s_15ns_24ns_37_4_1 #(
     .ID( 1 ),
     .NUM_STAGE( 4 ),
     .din0_WIDTH( 22 ),
     .din1_WIDTH( 15 ),
-    .din2_WIDTH( 23 ),
-    .dout_WIDTH( 36 ))
-mac_muladd_22s_15ns_23ns_36_4_1_U68(
+    .din2_WIDTH( 24 ),
+    .dout_WIDTH( 37 ))
+mac_muladd_22s_15ns_24ns_37_4_1_U68(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(grp_fu_275_p3),
@@ -492,9 +492,9 @@ assign f2_address0 = zext_ln60_fu_164_p1;
 
 assign fc3_w_address0 = zext_ln62_fu_179_p1;
 
-assign grp_fu_285_p1 = 36'd24766;
+assign grp_fu_285_p1 = 37'd29731;
 
-assign grp_fu_285_p2 = 36'd4194304;
+assign grp_fu_285_p2 = 37'd8388608;
 
 assign icmp_ln10_fu_237_p2 = (($signed(tmp_fu_228_p4) > $signed(6'd0)) ? 1'b1 : 1'b0);
 
@@ -516,15 +516,15 @@ assign sext_ln59_2_cast_fu_135_p1 = $signed(sext_ln59_2);
 
 assign tmp_fu_228_p1 = grp_fu_285_p3;
 
-assign tmp_fu_228_p4 = {{tmp_fu_228_p1[35:30]}};
+assign tmp_fu_228_p4 = {{tmp_fu_228_p1[36:31]}};
 
 assign trunc_ln11_3_fu_243_p1 = grp_fu_285_p3;
 
-assign trunc_ln11_3_fu_243_p4 = {{trunc_ln11_3_fu_243_p1[30:23]}};
+assign trunc_ln11_3_fu_243_p4 = {{trunc_ln11_3_fu_243_p1[31:24]}};
 
 assign trunc_ln7_3_fu_213_p1 = grp_fu_285_p3;
 
-assign trunc_ln7_3_fu_213_p4 = {{trunc_ln7_3_fu_213_p1[35:23]}};
+assign trunc_ln7_3_fu_213_p4 = {{trunc_ln7_3_fu_213_p1[36:24]}};
 
 assign zext_ln58_3_cast_fu_130_p1 = zext_ln58_3;
 
