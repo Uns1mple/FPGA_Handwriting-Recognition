@@ -3,7 +3,6 @@ set root [file normalize [file join [file dirname [info script]] ..]]
 create_project -force camera_lenet_lcd [file join $root build project] -part xc7z020clg400-2
 set_property target_language Verilog [current_project]
 set cache [file join $root build ip_cache]
-if {[info exists ::env(VIVADO_IP_CACHE)]} {set cache $::env(VIVADO_IP_CACHE)}
 file mkdir $cache
 set_property ip_output_repo $cache [current_project]
 set_property ip_cache_permissions {read write} [current_project]

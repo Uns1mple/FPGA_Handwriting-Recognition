@@ -27,8 +27,8 @@ python scripts\sim.py
 build.cmd
 ```
 
-1. XSim 读取 [sources.list](../sources.list)，另加工具自带的 glbl 和测试用 ILA 替身。在 `build/sim/live.log` 查找 `TEST_PASS: 3 camera frames`。Python 随后检查三个实际扫描出的字符图像并输出 `TEST_PASS: LCD capture and all 3 displayed result glyphs`。仿真从解包器输入注入，实板 SPI 电气链路以 ILA 验证。
-2. Vivado 从同一份清单读取 RTL、头文件目录、ROM 和约束。每次重新创建可丢弃的工程，由同一进程完成综合、布局布线和写 bit。输出写入 `output/`。成功时有 `BUILD_PASS:`、bit/ltx、时序和 DRC 报告。对比 `spi_input_setup.rpt` 与 `spi_input_hold.rpt` 里的 MISO 路径。
+1. 测试样本来自 MNIST 测试集索引 84、0、1（Python 零基索引），第三幅场景用常值覆盖以验证低对比度显示。XSim 读取 [sources.list](../sources.list)，另加工具自带的 glbl 和测试用 ILA 替身。在 `build/sim/live.log` 查找 `TEST_PASS: 3 camera frames`。Python 随后检查三个实际扫描出的字符图像并输出 `TEST_PASS: LCD capture and all 3 displayed result glyphs`。仿真从解包器输入注入，实板 SPI 电气链路以 ILA 验证。
+2. Vivado 从同一份清单读取 RTL、头文件目录、ROM 和约束。build.cmd 先校验随仓库提供的 Vivado 2022.2 单 ILA 调试核缓存，展开至本机 build/ip_cache，避免 Windows 另起调试核综合进程。缓存仅包含 dbg_hub 的工具生成文件，来自已验证的相机链路构建。每次重新创建可丢弃的工程，由同一进程完成综合、布局布线和写 bit。输出写入 `output/`。成功时有 `BUILD_PASS:`、bit/ltx、时序和 DRC 报告。对比 `spi_input_setup.rpt` 与 `spi_input_hold.rpt` 里的 MISO 路径。
 3. 如需在板上验收新输出，使用下列命令。产物与采集均按选择项区分；可随时用 `board.cmd program prebuilt` 恢复发布基线。
 
 ```bat
@@ -70,3 +70,9 @@ vitis_hls -f model/hls/build.tcl
 | 收帧增长但屏幕停住 | 依次查推理完成、换帧请求、LCD 帧起点及确认，见[时序说明](architecture.md) |
 | 右侧一直显示横杠 | 检查左侧框内笔画及背景对比度；显示有效位在 probe34[12] |
 | CRC 或短包增长 | 核对共地、引脚方向、GPIO12 启动条件和配套约束，保留完整包及 READY-dip 记录 |
+
+## 发布与后续同步
+
+从仓库根目录工作。开始改动前运行 `git pull --ff-only`。完成后查看 `git status --short` 和 `git diff`，显式暂存变更的源文件、说明和对应验证记录。提交后运行 `git push origin main`，用 `git rev-parse HEAD` 与 `git ls-remote origin refs/heads/main` 核对提交号。若远端有并行修改，先整合并重新验证再推送。
+
+预编译文件是同一次板级验证的配对产物。普通源码更新写入独立的 output 目录；发布新的实板基线时同时更新预编译文件、SHA256SUMS、证据和版本标签。GitHub 标签的 Source code (zip) 包含表中所有复现输入。

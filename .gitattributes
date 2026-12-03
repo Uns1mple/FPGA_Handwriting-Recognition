@@ -6,3 +6,4 @@
 /prebuilt/* -text
 /evidence/baseline/* -text
 *.cmd text eol=crlf
+*.zip binary

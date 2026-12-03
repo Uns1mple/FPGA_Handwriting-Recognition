@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from torch import nn
+from int_reference import NAMES, integers
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "generated"
@@ -17,7 +18,6 @@ DATA = ROOT / "data" / "mnist.npz"
 URL = "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz"
 
 MD5 = "8a61469f7ea1b51cbae51d4f78837e45"
-from int_reference import NAMES, integers
 
 
 class LeNet(nn.Module):
