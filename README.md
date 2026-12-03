@@ -9,6 +9,8 @@
 | 修改采集、推理或显示 | [一帧的生命周期](docs/architecture.md) · [构建清单](sources.list) |
 | 对照已测结果 | [实板记录、时序及仿真截图](evidence/README.md) · [发布文件校验值](prebuilt/SHA256SUMS) |
 
+[仅上板：下载烧录包](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/raw/refs/tags/v1.0.0/packages/FPGA-Handwriting-board.zip) · [下载 v1.0.0 完整 ZIP](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/archive/refs/tags/v1.0.0.zip) · [版本复现记录](evidence/reproduction.md)
+
 ## 接线和首次启动
 
 准备普通 ESP32-CAM（带 PSRAM 和 OV2640）、3.3 V 逻辑的 USB 转串口、领航者 XC7Z020-2CLG400、ATK-7084 800×480 RGB LCD、JTAG 下载器，以及安装 Vivado 2022.2 和对应 cable 驱动的 Windows PC。LCD 接板上配套 RGB 接口。断电连接信号，两板共地，ESP32-CAM 按模块规格供电，取出 TF 卡。

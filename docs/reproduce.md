@@ -29,6 +29,8 @@ build.cmd
 
 1. 测试样本来自 MNIST 测试集索引 84、0、1（Python 零基索引），第三幅场景用常值覆盖以验证低对比度显示。XSim 读取 [sources.list](../sources.list)，另加工具自带的 glbl 和测试用 ILA 替身。在 `build/sim/live.log` 查找 `TEST_PASS: 3 camera frames`。Python 随后检查三个实际扫描出的字符图像并输出 `TEST_PASS: LCD capture and all 3 displayed result glyphs`。仿真从解包器输入注入，实板 SPI 电气链路以 ILA 验证。
 2. Vivado 从同一份清单读取 RTL、头文件目录、ROM 和约束。build.cmd 先校验随仓库提供的 Vivado 2022.2 单 ILA 调试核缓存，展开至本机 build/ip_cache，避免 Windows 另起调试核综合进程。缓存仅包含 dbg_hub 的工具生成文件，来自已验证的相机链路构建。每次重新创建可丢弃的工程，由同一进程完成综合、布局布线和写 bit。输出写入 `output/`。成功时有 `BUILD_PASS:`、bit/ltx、时序和 DRC 报告。对比 `spi_input_setup.rpt` 与 `spi_input_hold.rpt` 里的 MISO 路径。
+对于 v1.0.0，可运行 `python scripts\compare_bitstreams.py prebuilt\lcd_top.bit output\lcd_top.bit`。检查器跳过 bit 容器头中的构建日期等元数据，逐字节比较实际配置区。
+
 3. 如需在板上验收新输出，使用下列命令。产物与采集均按选择项区分；可随时用 `board.cmd program prebuilt` 恢复发布基线。
 
 ```bat
@@ -76,3 +78,5 @@ vitis_hls -f model/hls/build.tcl
 从仓库根目录工作。开始改动前运行 `git pull --ff-only`。完成后查看 `git status --short` 和 `git diff`，显式暂存变更的源文件、说明和对应验证记录。提交后运行 `git push origin main`，用 `git rev-parse HEAD` 与 `git ls-remote origin refs/heads/main` 核对提交号。若远端有并行修改，先整合并重新验证再推送。
 
 预编译文件是同一次板级验证的配对产物。普通源码更新写入独立的 output 目录；发布新的实板基线时同时更新预编译文件、SHA256SUMS、证据和版本标签。GitHub 标签的 Source code (zip) 包含表中所有复现输入。
+
+仅上板包位于 [packages/FPGA-Handwriting-board.zip](../packages/FPGA-Handwriting-board.zip)。修改快速启动说明或更新发布镜像、板级脚本后，请运行 `python scripts\package_board.py` 同步生成烧录包，再提交。
