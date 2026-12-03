@@ -1,0 +1,52 @@
+{
+  "bit_sha256": "f3d03de68ed6c73f294c068a6c07495d8f863ba029a51fcbe4ae0b2ddd2b0078",
+  "ltx_sha256": "bca81153a8cee3ef21f35266d209e4b178e68c41e41889adb03a1d472f0d9689",
+  "spi_packet_bits": 20736,
+  "snapshots": [
+    {
+      "lcd_id": 28804,
+      "frame_count": 10,
+      "swap_count": 10,
+      "completed_frame_id": 9,
+      "image_good_count": 646,
+      "image_bad_count": 0,
+      "payload_crc_error_count": 0,
+      "spi_abort_count": 0,
+      "spi_timeout_count": 0,
+      "spi_ready_dip_count": 0,
+      "image_ready_sync": 1,
+      "displayed_digit": 4,
+      "display_digit_enabled": true
+    },
+    {
+      "lcd_id": 28804,
+      "frame_count": 15,
+      "swap_count": 15,
+      "completed_frame_id": 14,
+      "image_good_count": 927,
+      "image_bad_count": 0,
+      "payload_crc_error_count": 0,
+      "spi_abort_count": 0,
+      "spi_timeout_count": 0,
+      "spi_ready_dip_count": 0,
+      "image_ready_sync": 1,
+      "displayed_digit": 2,
+      "display_digit_enabled": true
+    },
+    {
+      "lcd_id": 28804,
+      "frame_count": 20,
+      "swap_count": 20,
+      "completed_frame_id": 19,
+      "image_good_count": 1209,
+      "image_bad_count": 0,
+      "payload_crc_error_count": 0,
+      "spi_abort_count": 0,
+      "spi_timeout_count": 0,
+      "spi_ready_dip_count": 0,
+      "image_ready_sync": 1,
+      "displayed_digit": 4,
+      "display_digit_enabled": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+/build/
+/output/
+/.Xil/
+*.jou
+/*.log
+/*.str
+__pycache__/
+/model/build/
+/model/data/
