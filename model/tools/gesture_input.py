@@ -1,14 +1,16 @@
-"""Integer reference for the 112x112 RGB565 region presented to the FPGA."""
+"""Integer reference for the RGB565 region presented to the FPGA."""
 import numpy as np
 from PIL import Image, ImageDraw
 
 
 def roi_input(rgb):
     r, g, b = np.asarray(rgb, dtype=np.int32).transpose(2, 0, 1)
-    if r.shape != (112, 112):
-        raise ValueError("Expected a 112x112 RGB region")
+    side = r.shape[0]
+    if r.shape != (side, side) or side < 28 or side % 28:
+        raise ValueError("Expected a square RGB region with side divisible by 28")
+    step = side // 28
     y = ((r & 248) + (r >> 5) + 2 * ((g & 252) + (g >> 6)) + (b & 248) + (b >> 5)) // 4
-    cells = y.reshape(28, 4, 28, 4).sum((1, 3)) // 16
+    cells = y.reshape(28, step, 28, step).sum((1, 3)) // (step * step)
     lo, hi = int(cells.min()), int(cells.max())
     span = hi - lo
     foreground = hi - cells if cells[::27, ::27].sum() >= 2 * (lo + hi) else cells - lo

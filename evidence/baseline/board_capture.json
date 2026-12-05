@@ -1,29 +1,34 @@
 {
-  "bit_sha256": "7b4d5b2d0f17d2a6e413a048261dd7ce18e53d1d37b7c30245b7be53a5a4c948",
-  "ltx_sha256": "3bee78f7219740ebc059d813e45bcc8260c0a4af5496d21577549f8492181d9d",
+  "bit_sha256": "5e69c1f0e812f7bd73b023c30ac275a088ea147db7aea1ec76c8ab00658c3bdf",
+  "ltx_sha256": "445d8b7c79b89ecb49b1cf5b7c092b28e5217b0f1cc7c04eba3aff2e1d21b8b3",
   "spi_packet_bits": 20736,
   "snapshots": [
     {
       "lcd_id": 28804,
-      "frame_count": 11,
-      "swap_count": 10,
-      "completed_frame_id": 1972,
-      "image_good_count": 660,
+      "frame_count": 12,
+      "swap_count": 12,
+      "completed_frame_id": 11,
+      "image_good_count": 724,
       "image_bad_count": 0,
       "payload_crc_error_count": 0,
       "spi_abort_count": 0,
       "spi_timeout_count": 0,
       "spi_ready_dip_count": 0,
       "image_ready_sync": 1,
-      "displayed_digit": 3,
-      "display_digit_enabled": true
+      "displayed_digit": 5,
+      "display_digit_enabled": true,
+      "hand_detected": true,
+      "hand_box_origin_bin_px": [
+        16,
+        80
+      ]
     },
     {
       "lcd_id": 28804,
-      "frame_count": 15,
-      "swap_count": 15,
-      "completed_frame_id": 1976,
-      "image_good_count": 943,
+      "frame_count": 17,
+      "swap_count": 16,
+      "completed_frame_id": 16,
+      "image_good_count": 1020,
       "image_bad_count": 0,
       "payload_crc_error_count": 0,
       "spi_abort_count": 0,
@@ -31,22 +36,32 @@
       "spi_ready_dip_count": 0,
       "image_ready_sync": 1,
       "displayed_digit": 3,
-      "display_digit_enabled": true
+      "display_digit_enabled": true,
+      "hand_detected": true,
+      "hand_box_origin_bin_px": [
+        16,
+        64
+      ]
     },
     {
       "lcd_id": 28804,
-      "frame_count": 20,
-      "swap_count": 20,
-      "completed_frame_id": 1981,
-      "image_good_count": 1225,
+      "frame_count": 21,
+      "swap_count": 21,
+      "completed_frame_id": 20,
+      "image_good_count": 1301,
       "image_bad_count": 0,
       "payload_crc_error_count": 0,
       "spi_abort_count": 0,
       "spi_timeout_count": 0,
       "spi_ready_dip_count": 0,
       "image_ready_sync": 1,
-      "displayed_digit": 3,
-      "display_digit_enabled": true
+      "displayed_digit": 1,
+      "display_digit_enabled": true,
+      "hand_detected": true,
+      "hand_box_origin_bin_px": [
+        48,
+        48
+      ]
     }
   ]
 }

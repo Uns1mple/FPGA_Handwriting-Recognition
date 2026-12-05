@@ -67,10 +67,12 @@ module lcd_top (
     wire [9:0] cnn_index;
     wire [7:0] cnn_byte;
     reg [4:0] result_bank0, result_bank1;
+    reg [34:0] box_bank0, box_bank1;
+    reg processing_frame;
     wire [5:0] next_chunk;
     wire [31:0] completed_frame_id, swap_count, displayed_frame_id;
     spi_master_rx #(.HALF_CLKS(8),.PACKET_BYTES(2592)) u_spi_master (
-        .clk(sys_clk),.rst_n(uart_reset_n),.allow_start(!swap_pending && !capture_frame_done && !inference_busy && !inference_done),
+        .clk(sys_clk),.rst_n(uart_reset_n),.allow_start(!swap_pending && !capture_frame_done && !processing_frame),
         .ready_async(esp_spi_ready),.miso(esp_spi_miso),
         .sclk(esp_spi_sclk),.cs_n(esp_spi_cs_n),.mosi(esp_spi_mosi),
         .ready_sync(spi_ready_sync),.busy(spi_busy),.byte_data(spi_byte_data),.byte_valid(spi_byte_valid),
@@ -112,15 +114,49 @@ module lcd_top (
         .last_error_header_crc(last_error_header_crc),.last_error_calculated_header_crc(last_error_calculated_header_crc),
         .last_error_sampled_bits(last_error_sampled_bits),.last_error_byte_count(last_error_byte_count),
         .last_error_ready_dipped(last_error_ready_dipped),.last_error_ready_dip_bits(last_error_ready_dip_bits));
-    // A captured bank can be published when its classification has completed.
-    wire frame_ready_to_present = inference_done;
-    crop_digit crop(.clk(sys_clk),.rst_n(uart_reset_n),.wr_en(wr_en),.wr_addr(wr_addr),.rgb(wr_data),
-        .read_index(cnn_index),.normalized(cnn_byte),.contrast_ok(contrast_ok),.intensity_range(roi_range));
-    live_lenet network(.clk(sys_clk),.rst_n(uart_reset_n),.start(capture_frame_done),.image_byte(cnn_byte),
+    // Pixel writes are speculative until the parser confirms the complete frame.
+    reg [8:0] next_x;
+    reg [7:0] next_y;
+    wire [8:0] camera_x = wr_addr==0 ? 9'd0 : next_x;
+    wire [7:0] camera_y = wr_addr==0 ? 8'd0 : next_y;
+    always @(posedge sys_clk) if (wr_en) begin
+        next_x<=camera_x==319 ? 9'd0 : camera_x+1'b1;
+        next_y<=camera_x==319 ? camera_y+1'b1 : camera_y;
+    end
+    wire [7:0] red={wr_data[15:11],wr_data[15:13]};
+    wire [7:0] green={wr_data[10:5],wr_data[10:9]};
+    wire [7:0] blue={wr_data[4:0],wr_data[4:2]};
+    wire [9:0] luma_sum={2'b0,red}+{1'b0,green,1'b0}+{2'b0,blue};
+    wire location_done, hand_found, crop_done;
+    wire [8:0] hand_x0, hand_x1;
+    wire [7:0] hand_y0, hand_y1;
+    hand_locator locate(.clk(sys_clk),.rst_n(uart_reset_n),.pixel_valid(wr_en),.frame_done(capture_frame_done),
+        .x(camera_x),.y(camera_y),.r(red),.g(green),.b(blue),
+        .done(location_done),.found(hand_found),.x0(hand_x0),.x1(hand_x1),.y0(hand_y0),.y1(hand_y1));
+    hand_crop crop(.clk(sys_clk),.rst_n(uart_reset_n),.pixel_valid(wr_en),.pixel_index(wr_addr),
+        .luma(luma_sum[9:2]),.start(location_done && hand_found),
+        .box_x0(hand_x0),.box_x1(hand_x1),.box_y0(hand_y0),.box_y1(hand_y1),
+        .read_index(cnn_index),.normalized(cnn_byte),.contrast_ok(contrast_ok),
+        .intensity_range(roi_range),.done(crop_done));
+    live_lenet network(.clk(sys_clk),.rst_n(uart_reset_n),.start(crop_done && contrast_ok),.image_byte(cnn_byte),
         .image_index(cnn_index),.busy(inference_busy),.done(inference_done),.digit(predicted_digit));
-    always @(posedge sys_clk) if (inference_done) begin
-        if (write_bank) result_bank1<={contrast_ok,predicted_digit};
-        else result_bank0<={contrast_ok,predicted_digit};
+
+    // The bank crosses clock domains unchanged until the LCD acknowledges it.
+    wire frame_ready_to_present = inference_done || (location_done && !hand_found) ||
+                                  (crop_done && !contrast_ok);
+    always @(posedge sys_clk) begin
+        if (!uart_reset_n) processing_frame<=0;
+        else if (capture_frame_done) processing_frame<=1;
+        else if (frame_ready_to_present) processing_frame<=0;
+        if (frame_ready_to_present) begin
+            if (write_bank) begin
+                box_bank1<={hand_found,hand_x0,hand_x1,hand_y0,hand_y1};
+                result_bank1<={inference_done,inference_done ? predicted_digit : 4'd0};
+            end else begin
+                box_bank0<={hand_found,hand_x0,hand_x1,hand_y0,hand_y1};
+                result_bank0<={inference_done,inference_done ? predicted_digit : 4'd0};
+            end
+        end
     end
     frame_exchange u_frame_exchange (.sys_clk(sys_clk),.sys_rst_n(uart_reset_n),
         .frame_complete(frame_ready_to_present),.completed_frame_id(completed_frame_id),
@@ -135,7 +171,8 @@ module lcd_top (
     assign image_ready=display_valid;
     split_view view(.clk(lcd_pclk),.rst_n(pixel_reset_n),.req(pixel_req),.valid(display_valid),
         .x(pixel_xpos),.y(pixel_ypos),.preview(display_bank ? rd_data1 : rd_data0),
-        .prediction(display_bank ? result_bank1 : result_bank0),.read_en(rd_en),.read_addr(rd_addr),.color(pixel_data));
+        .prediction(display_bank ? result_bank1 : result_bank0),.hand_box(display_bank ? box_bank1 : box_bank0),
+        .read_en(rd_en),.read_addr(rd_addr),.color(pixel_data));
     (* ASYNC_REG="TRUE" *) reg image_ready_meta, image_ready_sync;
     (* ASYNC_REG="TRUE" *) reg display_bank_meta, display_bank_sync;
     always @(posedge sys_clk or negedge uart_reset_n) begin
@@ -152,6 +189,12 @@ module lcd_top (
         end
     end
     assign uart_led={error_sticky,activity_state};
+    wire [34:0] current_debug_box = display_bank_sync ? box_bank1 : box_bank0;
+    (* KEEP="TRUE" *) reg [9:0] displayed_hand_position;
+    always @(posedge sys_clk) begin
+        if (!uart_reset_n || !image_ready_sync) displayed_hand_position<=0;
+        else displayed_hand_position<={current_debug_box[34],current_debug_box[33:29],current_debug_box[15:12]};
+    end
     ila_uart u_ila_uart (.clk(sys_clk),
         .probe0(uart_valid),.probe1(packet_count),.probe2(bad_packet_count),.probe3(lcd_id),
         .probe4(image_ready_sync),.probe5(spi_ready_sync),.probe6(spi_busy),
@@ -163,7 +206,7 @@ module lcd_top (
         .probe24(write_bank),.probe25(display_bank_sync),.probe26(spi_timeout_count),
         .probe27(spi_abort_count),.probe28(spi_ready_dip_count),.probe29(spi_debug_ready_dip_bits),
         .probe30(last_error_flags),.probe31(last_error_frame_id),.probe32(last_error_chunk),
-        .probe33(last_error_calculated_crc),.probe34({11'd0,roi_range,display_bank_sync ? result_bank1 : result_bank0,4'd0,predicted_digit}),
+        .probe33(last_error_calculated_crc),.probe34({displayed_hand_position,1'b0,roi_range,display_bank_sync ? result_bank1 : result_bank0,4'd0,predicted_digit}),
         .probe35(last_error_header_crc),.probe36(last_error_calculated_header_crc),
         .probe37(spi_debug_sampled_bits),.probe38(wr_addr),.probe39(wr_en),
         .probe40(frame_timeout_count),.probe41(last_error_ready_dipped),.probe42(last_error_ready_dip_bits),

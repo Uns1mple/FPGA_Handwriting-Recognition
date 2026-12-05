@@ -34,17 +34,17 @@ run("xelab",["--timescale","1ns/1ps","-L","unisims_ver","tb_live","glbl","-s","l
 log=run("xsim",["live","-runall","-log","live.log"])
 if "TEST_PASS: 3 camera frames" not in log: raise RuntimeError(log[-2500:])
 scores=np.loadtxt(work/"scores.hex",dtype=str)
-scores=np.array([int(s,16) for s in scores],dtype=np.uint8).view(np.int8).reshape(3,6)
+scores=np.array([int(s,16) for s in scores],dtype=np.uint8).view(np.int8).reshape(2,6)
 out=ROOT/"output"
 out.mkdir(exist_ok=True)
 segments=["abcdef","bc","abdeg","abcdg","bcfg","acdfg","acdefg","abc","abcdefg","abcdfg"]
 rects={"a":(555,128,645,148),"b":(645,148,665,230),"c":(645,250,665,332),"d":(555,332,645,352),
        "e":(535,250,555,332),"f":(535,148,555,230),"g":(555,230,645,250)}
-for f,row in enumerate(scores):
+for f in range(3):
     rgb=np.fromfile(work/f"scan_{f}.rgb",np.uint8).reshape(480,800,3)
     target=np.empty((240,200,3),np.uint8)
     target[:]=[16,32,41]
-    for key in ("g" if f==2 else segments[row.argmax()]):
+    for key in ("g" if f==2 else segments[scores[f].argmax()]):
         x,y,xx,yy=rects[key]
         target[y-120:yy-120,x-500:xx-500]=[129,147,154] if f==2 else [86,232,167]
     if not np.array_equal(rgb[120:360,500:700],target): raise ValueError(f"Incorrect displayed class for scene {f}")

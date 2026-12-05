@@ -1,13 +1,17 @@
 module split_view(input wire clk, rst_n, req, valid, input wire [9:0] x,
     input wire [8:0] y, input wire [7:0] preview, input wire [4:0] prediction,
+    input wire [34:0] hand_box,
     output wire read_en, output wire [16:0] read_addr, output wire [23:0] color);
     wire camera=x>=40 && x<360 && y>=120 && y<360;
     wire [8:0] sx=x-40;
     wire [7:0] sy=y-120;
     assign read_en=req && valid && camera;
     assign read_addr=read_en ? sy*320+sx : 0;
-    wire roi_outline=(x>=142 && x<258 && y>=182 && y<298)
-        && !(x>=144 && x<256 && y>=184 && y<296);
+    wire [8:0] box_x0=hand_box[33:25], box_x1=hand_box[24:16];
+    wire [7:0] box_y0=hand_box[15:8], box_y1=hand_box[7:0];
+    wire in_box=hand_box[34] && sx>=box_x0 && sx<=box_x1 && sy>=box_y0 && sy<=box_y1;
+    wire roi_outline=in_box && (sx<=box_x0+9'd1 || sx>=box_x1-9'd1 ||
+                                sy<=box_y0+8'd1 || sy>=box_y1-8'd1);
     wire left=x<400;
     wire [9:0] tx=left ? x-128 : x-540;
     wire [8:0] ty=y-62;

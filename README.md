@@ -1,6 +1,6 @@
-# FPGA 实时手势识别
+# FPGA 实时手势识别和跟踪
 
-普通 AI-Thinker ESP32-CAM（OV2640）采集 320×240 彩色图像，领航者 XC7Z020 的 PL 通过 SPI 接收图像并执行 INT8 LeNet。ATK-7084 左栏显示取景和中央识别框，右栏显示同一帧的手势类别 0–5。用干净的浅色背景，把手放入框内，手指完整入镜。0 为拇指和食指成圈，1–5 沿用训练目录对应的手势标签；低对比度时右栏显示横杠。
+普通 AI-Thinker ESP32-CAM（OV2640）采集 320×240 图像。XC7Z020 在每个完整帧内定位单手，从手的位置裁剪图像并执行 INT8 LeNet。ATK-7084 左栏用黄色框跟随手的位置，右栏显示同一帧的手势类别 0–5。手移出画面时，黄色框消失，右栏显示横杠。
 
 | 我想做什么 | 从这里开始 |
 |---|---|
@@ -9,9 +9,9 @@
 | 修改采集、推理或显示 | [一帧的生命周期](docs/architecture.md) · [构建清单](sources.list) |
 | 对照已测结果 | [实板记录、时序及仿真截图](evidence/README.md) · [发布文件校验值](prebuilt/SHA256SUMS) |
 
-[仅上板：下载烧录包](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/raw/refs/tags/v2.0.0/packages/FPGA-Handwriting-board.zip) · [下载 v2.0.0 完整 ZIP](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/archive/refs/tags/v2.0.0.zip) · [版本复现记录](evidence/reproduction.md)
+[仅上板：下载烧录包](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/raw/refs/tags/v2.1.0/packages/FPGA-Handwriting-board.zip) · [下载 v2.1.0 完整 ZIP](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/archive/refs/tags/v2.1.0.zip) · [版本复现记录](evidence/reproduction.md)
 
-旧版手写数字演示可通过 [v1.0.0](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/tree/v1.0.0) 获取。
+固定框手势版见 [v2.0.0](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/tree/v2.0.0)。旧版手写数字演示可通过 [v1.0.0](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/tree/v1.0.0) 获取。
 
 ## 接线和首次启动
 
@@ -42,7 +42,7 @@
    board.cmd program
    ```
 
-4. 在识别框内变换手势，观察左侧画面与右侧结果。要记录硬件证据，在根目录执行以下命令。检查器要求 LCD ID 为 7084、完整 SPI 事务达到 20,736 位、有效包数及收帧/换帧计数连续增长。快照存入 `output/captures/prebuilt/`。
+4. 在单色哑光背景前展示一只手，把指尖留在预览画面内。前后移动可改变框的大小，从左到右移动可检验跟随。0 是拇指和食指成圈。肤色相近的背景或另一只手可能干扰定位。要记录硬件证据，在根目录执行以下命令。检查器要求 LCD ID 为 7084、完整 SPI 事务达到 20,736 位、有效包数及收帧/换帧计数连续增长。快照存入 `output/captures/prebuilt/`。
 
    ```bat
    board.cmd check

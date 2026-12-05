@@ -182,56 +182,56 @@ reg    conv2_b_ce0;
 wire   [11:0] conv2_b_q0;
 wire   [6:0] fc1_b_address0;
 reg    fc1_b_ce0;
-wire   [10:0] fc1_b_q0;
+wire   [11:0] fc1_b_q0;
 wire   [6:0] fc2_b_address0;
 reg    fc2_b_ce0;
-wire   [9:0] fc2_b_q0;
+wire   [10:0] fc2_b_q0;
 wire   [2:0] fc3_b_address0;
 reg    fc3_b_ce0;
-wire   [7:0] fc3_b_q0;
-wire   [10:0] add_ln18_fu_459_p2;
-reg   [10:0] add_ln18_reg_1006;
+wire   [8:0] fc3_b_q0;
+wire   [10:0] add_ln18_fu_461_p2;
+reg   [10:0] add_ln18_reg_1008;
 wire    ap_CS_fsm_state3;
-wire   [0:0] icmp_ln19_fu_468_p2;
-reg   [0:0] icmp_ln19_reg_1014;
-wire   [0:0] icmp_ln18_fu_453_p2;
-wire   [7:0] select_ln18_3_fu_544_p3;
-reg   [7:0] select_ln18_3_reg_1020;
-wire   [4:0] select_ln18_4_fu_552_p3;
-reg   [4:0] select_ln18_4_reg_1025;
-wire   [0:0] and_ln18_fu_591_p2;
-reg   [0:0] and_ln18_reg_1035;
-wire   [7:0] select_ln19_1_fu_623_p3;
-reg   [7:0] select_ln19_1_reg_1040;
-wire   [3:0] select_ln19_2_fu_631_p3;
-reg   [3:0] select_ln19_2_reg_1046;
-reg   [11:0] conv2_b_load_reg_1067;
+wire   [0:0] icmp_ln19_fu_470_p2;
+reg   [0:0] icmp_ln19_reg_1016;
+wire   [0:0] icmp_ln18_fu_455_p2;
+wire   [7:0] select_ln18_3_fu_546_p3;
+reg   [7:0] select_ln18_3_reg_1022;
+wire   [4:0] select_ln18_4_fu_554_p3;
+reg   [4:0] select_ln18_4_reg_1027;
+wire   [0:0] and_ln18_fu_593_p2;
+reg   [0:0] and_ln18_reg_1037;
+wire   [7:0] select_ln19_1_fu_625_p3;
+reg   [7:0] select_ln19_1_reg_1042;
+wire   [3:0] select_ln19_2_fu_633_p3;
+reg   [3:0] select_ln19_2_reg_1048;
+reg   [11:0] conv2_b_load_reg_1069;
 wire    ap_CS_fsm_state4;
-wire   [3:0] select_ln19_fu_653_p3;
-reg   [3:0] select_ln19_reg_1072;
-wire   [9:0] add_ln34_fu_691_p2;
-reg   [9:0] add_ln34_reg_1078;
-wire   [0:0] trunc_ln34_fu_697_p1;
-reg   [0:0] trunc_ln34_reg_1083;
+wire   [3:0] select_ln19_fu_655_p3;
+reg   [3:0] select_ln19_reg_1074;
+wire   [9:0] add_ln34_fu_693_p2;
+reg   [9:0] add_ln34_reg_1080;
+wire   [0:0] trunc_ln34_fu_699_p1;
+reg   [0:0] trunc_ln34_reg_1085;
 wire    ap_CS_fsm_state6;
-reg   [15:0] phi_mul_load_reg_1092;
+reg   [15:0] phi_mul_load_reg_1094;
 wire    ap_CS_fsm_state11;
-reg   [6:0] o_5_reg_1097;
-wire   [0:0] icmp_ln58_fu_820_p2;
-reg   [10:0] acc_reg_1117;
+reg   [6:0] o_5_reg_1099;
+wire   [0:0] icmp_ln58_fu_822_p2;
+reg   [11:0] acc_reg_1119;
 wire    ap_CS_fsm_state12;
-reg   [6:0] o_6_reg_1122;
+reg   [6:0] o_6_reg_1124;
 wire    ap_CS_fsm_state14;
-wire   [0:0] icmp_ln58_1_fu_855_p2;
-reg   [9:0] acc_6_reg_1151;
+wire   [0:0] icmp_ln58_1_fu_857_p2;
+reg   [10:0] acc_6_reg_1153;
 wire    ap_CS_fsm_state15;
-wire   [13:0] empty_71_fu_905_p2;
-reg   [13:0] empty_71_reg_1156;
-reg   [8:0] phi_mul312_load_reg_1161;
+wire   [13:0] empty_71_fu_907_p2;
+reg   [13:0] empty_71_reg_1158;
+reg   [8:0] phi_mul312_load_reg_1163;
 wire    ap_CS_fsm_state17;
-reg   [2:0] o_7_reg_1166;
-wire   [0:0] icmp_ln58_2_fu_924_p2;
-reg   [7:0] acc_7_reg_1179;
+reg   [2:0] o_7_reg_1168;
+wire   [0:0] icmp_ln58_2_fu_926_p2;
+reg   [8:0] acc_7_reg_1181;
 wire    ap_CS_fsm_state18;
 reg   [10:0] p1_address0;
 reg    p1_ce0;
@@ -261,198 +261,198 @@ reg   [6:0] f2_address0;
 reg    f2_ce0;
 reg    f2_we0;
 wire   [7:0] f2_q0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_ready;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address2;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce2;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address3;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce3;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address2;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce2;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address3;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce3;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address2;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce2;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address3;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce3;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address2;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce2;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address3;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce3;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address2;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce2;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address3;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce3;
-wire   [10:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_we0;
-wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_d0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_ready;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce1;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce0;
-wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address1;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce1;
-wire   [8:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_we0;
-wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_d0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_ready;
-wire   [10:0] grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_ce0;
-wire  signed [22:0] grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_acc_5_out;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_acc_5_out_ap_vld;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_ready;
-wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_we0;
-wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_d0;
-wire   [8:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_ready;
-wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_we0;
-wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_d0;
-wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_done;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_idle;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_ready;
-wire   [2:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_ce0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_we0;
-wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_d0;
-wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_address0;
-wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_ce0;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_ready;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address2;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce2;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address3;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce3;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address2;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce2;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address3;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce3;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address2;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce2;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address3;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce3;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address2;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce2;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address3;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce3;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address2;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce2;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address3;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce3;
+wire   [10:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_we0;
+wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_d0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_ready;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce1;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce0;
+wire   [9:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address1;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce1;
+wire   [8:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_we0;
+wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_d0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_ready;
+wire   [10:0] grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_ce0;
+wire  signed [22:0] grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_acc_5_out;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_acc_5_out_ap_vld;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_ready;
+wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_we0;
+wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_d0;
+wire   [8:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_ready;
+wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_we0;
+wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_d0;
+wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_done;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_idle;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_ready;
+wire   [2:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_ce0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_we0;
+wire   [7:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_d0;
+wire   [6:0] grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_address0;
+wire    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_ce0;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg;
 wire    ap_CS_fsm_state2;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg;
 wire    ap_CS_fsm_state10;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg;
 wire    ap_CS_fsm_state5;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg;
 wire    ap_CS_fsm_state13;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg;
 wire    ap_CS_fsm_state16;
-reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg;
+reg    grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg;
 wire    ap_CS_fsm_state19;
-wire   [63:0] zext_ln18_2_fu_560_p1;
-wire   [63:0] zext_ln34_2_fu_763_p1;
+wire   [63:0] zext_ln18_2_fu_562_p1;
+wire   [63:0] zext_ln34_2_fu_765_p1;
 wire    ap_CS_fsm_state9;
-wire   [63:0] zext_ln58_fu_832_p1;
-wire   [63:0] zext_ln58_1_fu_867_p1;
-wire   [63:0] zext_ln58_2_fu_936_p1;
-reg   [3:0] x_fu_142;
-wire   [3:0] add_ln20_fu_768_p2;
-reg   [3:0] y_1_fu_146;
-reg   [7:0] indvar_flatten163_fu_150;
-wire   [7:0] select_ln19_3_fu_779_p3;
-reg   [4:0] o_fu_154;
-reg   [10:0] indvar_flatten191_fu_158;
-reg   [15:0] phi_mul_fu_190;
-wire   [15:0] add_ln58_3_fu_814_p2;
-reg   [6:0] o_1_fu_194;
-wire   [6:0] add_ln58_fu_826_p2;
-reg   [6:0] o_2_fu_198;
-wire   [6:0] add_ln58_1_fu_861_p2;
-reg   [8:0] phi_mul312_fu_202;
-wire   [8:0] add_ln58_4_fu_918_p2;
-reg   [2:0] o_3_fu_206;
-wire   [2:0] add_ln58_2_fu_930_p2;
-wire   [7:0] select_ln9_1_fu_753_p3;
-wire   [3:0] empty_fu_397_p1;
-wire   [6:0] p_shl1_fu_401_p3;
-wire   [4:0] empty_63_fu_413_p2;
-wire   [7:0] p_shl12_cast_fu_409_p1;
-wire   [7:0] p_shl13_cast_fu_423_p1;
-wire   [5:0] p_shl13_cast17_fu_419_p1;
-wire   [5:0] zext_ln19_fu_433_p1;
-wire   [5:0] tmp1_fu_437_p2;
-wire   [7:0] tmp1_cast_fu_443_p1;
-wire   [4:0] add_ln18_1_fu_482_p2;
-wire   [3:0] empty_67_fu_488_p1;
-wire   [6:0] p_shl12_mid1_fu_492_p3;
-wire   [6:0] select_ln18_1_fu_504_p3;
-wire   [4:0] empty_68_fu_516_p2;
-wire   [4:0] select_ln18_2_fu_522_p3;
-wire   [7:0] p_shl12_cast_mid1_fu_500_p1;
-wire   [7:0] p_shl13_cast_mid1_fu_534_p1;
-wire   [7:0] p_mid1175_fu_538_p2;
-wire   [7:0] empty_64_fu_427_p2;
-wire   [7:0] p_mid1183_fu_565_p2;
-wire   [7:0] empty_65_fu_447_p2;
-wire   [0:0] icmp_ln20_fu_585_p2;
-wire   [0:0] xor_ln18_fu_579_p2;
-wire   [3:0] select_ln18_fu_474_p3;
-wire   [3:0] add_ln19_fu_597_p2;
-wire   [5:0] zext_ln18_1_fu_530_p1;
-wire   [5:0] zext_ln19_1_fu_603_p1;
-wire   [5:0] tmp1_mid1_fu_607_p2;
-wire   [7:0] tmp1_cast_mid1_fu_613_p1;
-wire   [7:0] zext_ln18_fu_512_p1;
-wire   [7:0] p_mid1161_fu_617_p2;
-wire   [7:0] select_ln18_5_fu_571_p3;
-wire   [0:0] or_ln19_fu_649_p2;
-wire   [2:0] lshr_ln_fu_668_p4;
-wire   [7:0] zext_ln34_fu_678_p1;
-wire   [7:0] add_ln34_1_fu_682_p2;
-wire   [9:0] zext_ln34_1_fu_687_p1;
-wire   [9:0] shl_ln34_mid2_fu_661_p3;
-wire  signed [37:0] tmp_fu_708_p1;
-wire   [37:0] grp_fu_951_p3;
-wire  signed [37:0] tmp_12_fu_715_p1;
-wire   [7:0] tmp_12_fu_715_p4;
-wire  signed [37:0] trunc_ln11_1_fu_730_p1;
-wire   [0:0] tmp_fu_708_p3;
-wire   [0:0] icmp_ln10_fu_724_p2;
-wire   [0:0] or_ln9_fu_747_p2;
-wire   [7:0] select_ln9_fu_739_p3;
-wire   [7:0] trunc_ln11_1_fu_730_p4;
-wire   [7:0] add_ln19_1_fu_773_p2;
-wire   [9:0] p_shl7_fu_894_p3;
-wire   [13:0] p_shl_fu_887_p3;
-wire   [13:0] p_shl33_cast_fu_901_p1;
-wire   [14:0] grp_fu_951_p1;
-wire   [22:0] grp_fu_951_p2;
+wire   [63:0] zext_ln58_fu_834_p1;
+wire   [63:0] zext_ln58_1_fu_869_p1;
+wire   [63:0] zext_ln58_2_fu_938_p1;
+reg   [3:0] x_fu_144;
+wire   [3:0] add_ln20_fu_770_p2;
+reg   [3:0] y_1_fu_148;
+reg   [7:0] indvar_flatten163_fu_152;
+wire   [7:0] select_ln19_3_fu_781_p3;
+reg   [4:0] o_fu_156;
+reg   [10:0] indvar_flatten191_fu_160;
+reg   [15:0] phi_mul_fu_192;
+wire   [15:0] add_ln58_3_fu_816_p2;
+reg   [6:0] o_1_fu_196;
+wire   [6:0] add_ln58_fu_828_p2;
+reg   [6:0] o_2_fu_200;
+wire   [6:0] add_ln58_1_fu_863_p2;
+reg   [8:0] phi_mul312_fu_204;
+wire   [8:0] add_ln58_4_fu_920_p2;
+reg   [2:0] o_3_fu_208;
+wire   [2:0] add_ln58_2_fu_932_p2;
+wire   [7:0] select_ln9_1_fu_755_p3;
+wire   [3:0] empty_fu_399_p1;
+wire   [6:0] p_shl1_fu_403_p3;
+wire   [4:0] empty_63_fu_415_p2;
+wire   [7:0] p_shl12_cast_fu_411_p1;
+wire   [7:0] p_shl13_cast_fu_425_p1;
+wire   [5:0] p_shl13_cast17_fu_421_p1;
+wire   [5:0] zext_ln19_fu_435_p1;
+wire   [5:0] tmp1_fu_439_p2;
+wire   [7:0] tmp1_cast_fu_445_p1;
+wire   [4:0] add_ln18_1_fu_484_p2;
+wire   [3:0] empty_67_fu_490_p1;
+wire   [6:0] p_shl12_mid1_fu_494_p3;
+wire   [6:0] select_ln18_1_fu_506_p3;
+wire   [4:0] empty_68_fu_518_p2;
+wire   [4:0] select_ln18_2_fu_524_p3;
+wire   [7:0] p_shl12_cast_mid1_fu_502_p1;
+wire   [7:0] p_shl13_cast_mid1_fu_536_p1;
+wire   [7:0] p_mid1175_fu_540_p2;
+wire   [7:0] empty_64_fu_429_p2;
+wire   [7:0] p_mid1183_fu_567_p2;
+wire   [7:0] empty_65_fu_449_p2;
+wire   [0:0] icmp_ln20_fu_587_p2;
+wire   [0:0] xor_ln18_fu_581_p2;
+wire   [3:0] select_ln18_fu_476_p3;
+wire   [3:0] add_ln19_fu_599_p2;
+wire   [5:0] zext_ln18_1_fu_532_p1;
+wire   [5:0] zext_ln19_1_fu_605_p1;
+wire   [5:0] tmp1_mid1_fu_609_p2;
+wire   [7:0] tmp1_cast_mid1_fu_615_p1;
+wire   [7:0] zext_ln18_fu_514_p1;
+wire   [7:0] p_mid1161_fu_619_p2;
+wire   [7:0] select_ln18_5_fu_573_p3;
+wire   [0:0] or_ln19_fu_651_p2;
+wire   [2:0] lshr_ln_fu_670_p4;
+wire   [7:0] zext_ln34_fu_680_p1;
+wire   [7:0] add_ln34_1_fu_684_p2;
+wire   [9:0] zext_ln34_1_fu_689_p1;
+wire   [9:0] shl_ln34_mid2_fu_663_p3;
+wire  signed [37:0] tmp_fu_710_p1;
+wire   [37:0] grp_fu_953_p3;
+wire  signed [37:0] tmp_12_fu_717_p1;
+wire   [6:0] tmp_12_fu_717_p4;
+wire  signed [37:0] trunc_ln11_1_fu_732_p1;
+wire   [0:0] tmp_fu_710_p3;
+wire   [0:0] icmp_ln10_fu_726_p2;
+wire   [0:0] or_ln9_fu_749_p2;
+wire   [7:0] select_ln9_fu_741_p3;
+wire   [7:0] trunc_ln11_1_fu_732_p4;
+wire   [7:0] add_ln19_1_fu_775_p2;
+wire   [9:0] p_shl7_fu_896_p3;
+wire   [13:0] p_shl_fu_889_p3;
+wire   [13:0] p_shl33_cast_fu_903_p1;
+wire   [14:0] grp_fu_953_p1;
+wire   [23:0] grp_fu_953_p2;
 wire    ap_CS_fsm_state8;
 reg   [18:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
@@ -479,12 +479,12 @@ wire    ap_ce_reg;
 // power-on initialization
 initial begin
 #0 ap_CS_fsm = 19'd1;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg = 1'b0;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg = 1'b0;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg = 1'b0;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg = 1'b0;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg = 1'b0;
-#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg = 1'b0;
+#0 grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg = 1'b0;
 end
 
 lenet_tail_classify_tail_conv2_b_ROM_AUTO_1R #(
@@ -500,7 +500,7 @@ conv2_b_U(
 );
 
 lenet_tail_classify_tail_fc1_b_ROM_AUTO_1R #(
-    .DataWidth( 11 ),
+    .DataWidth( 12 ),
     .AddressRange( 120 ),
     .AddressWidth( 7 ))
 fc1_b_U(
@@ -512,7 +512,7 @@ fc1_b_U(
 );
 
 lenet_tail_classify_tail_fc2_b_ROM_AUTO_1R #(
-    .DataWidth( 10 ),
+    .DataWidth( 11 ),
     .AddressRange( 84 ),
     .AddressWidth( 7 ))
 fc2_b_U(
@@ -524,7 +524,7 @@ fc2_b_U(
 );
 
 lenet_tail_classify_tail_fc3_b_ROM_AUTO_1R #(
-    .DataWidth( 8 ),
+    .DataWidth( 9 ),
     .AddressRange( 6 ),
     .AddressWidth( 3 ))
 fc3_b_U(
@@ -545,7 +545,7 @@ p1_U(
     .address0(p1_address0),
     .ce0(p1_ce0),
     .we0(p1_we0),
-    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_d0),
+    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_d0),
     .q0(p1_q0)
 );
 
@@ -559,9 +559,9 @@ c2_U(
     .address0(c2_address0),
     .ce0(c2_ce0),
     .we0(c2_we0),
-    .d0(select_ln9_1_fu_753_p3),
+    .d0(select_ln9_1_fu_755_p3),
     .q0(c2_q0),
-    .address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address1),
+    .address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address1),
     .ce1(c2_ce1),
     .q1(c2_q1)
 );
@@ -576,9 +576,9 @@ c2_1_U(
     .address0(c2_1_address0),
     .ce0(c2_1_ce0),
     .we0(c2_1_we0),
-    .d0(select_ln9_1_fu_753_p3),
+    .d0(select_ln9_1_fu_755_p3),
     .q0(c2_1_q0),
-    .address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address1),
+    .address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address1),
     .ce1(c2_1_ce1),
     .q1(c2_1_q1)
 );
@@ -593,7 +593,7 @@ p2_U(
     .address0(p2_address0),
     .ce0(p2_ce0),
     .we0(p2_we0),
-    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_d0),
+    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_d0),
     .q0(p2_q0)
 );
 
@@ -607,7 +607,7 @@ f1_U(
     .address0(f1_address0),
     .ce0(f1_ce0),
     .we0(f1_we0),
-    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_d0),
+    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_d0),
     .q0(f1_q0)
 );
 
@@ -621,199 +621,199 @@ f2_U(
     .address0(f2_address0),
     .ce0(f2_ce0),
     .we0(f2_we0),
-    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_d0),
+    .d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_d0),
     .q0(f2_q0)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_ready),
-    .conv1_0_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address0),
-    .conv1_0_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_ready),
+    .conv1_0_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address0),
+    .conv1_0_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce0),
     .conv1_0_q0(conv1_0_q0),
-    .conv1_0_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address1),
-    .conv1_0_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce1),
+    .conv1_0_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address1),
+    .conv1_0_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce1),
     .conv1_0_q1(conv1_0_q1),
-    .conv1_0_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address2),
-    .conv1_0_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce2),
+    .conv1_0_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address2),
+    .conv1_0_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce2),
     .conv1_0_q2(conv1_0_q2),
-    .conv1_0_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address3),
-    .conv1_0_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce3),
+    .conv1_0_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address3),
+    .conv1_0_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce3),
     .conv1_0_q3(conv1_0_q3),
-    .conv1_1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address0),
-    .conv1_1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce0),
+    .conv1_1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address0),
+    .conv1_1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce0),
     .conv1_1_q0(conv1_1_q0),
-    .conv1_1_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address1),
-    .conv1_1_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce1),
+    .conv1_1_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address1),
+    .conv1_1_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce1),
     .conv1_1_q1(conv1_1_q1),
-    .conv1_1_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address2),
-    .conv1_1_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce2),
+    .conv1_1_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address2),
+    .conv1_1_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce2),
     .conv1_1_q2(conv1_1_q2),
-    .conv1_1_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address3),
-    .conv1_1_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce3),
+    .conv1_1_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address3),
+    .conv1_1_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce3),
     .conv1_1_q3(conv1_1_q3),
-    .conv1_2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address0),
-    .conv1_2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce0),
+    .conv1_2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address0),
+    .conv1_2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce0),
     .conv1_2_q0(conv1_2_q0),
-    .conv1_2_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address1),
-    .conv1_2_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce1),
+    .conv1_2_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address1),
+    .conv1_2_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce1),
     .conv1_2_q1(conv1_2_q1),
-    .conv1_2_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address2),
-    .conv1_2_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce2),
+    .conv1_2_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address2),
+    .conv1_2_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce2),
     .conv1_2_q2(conv1_2_q2),
-    .conv1_2_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address3),
-    .conv1_2_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce3),
+    .conv1_2_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address3),
+    .conv1_2_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce3),
     .conv1_2_q3(conv1_2_q3),
-    .conv1_3_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address0),
-    .conv1_3_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce0),
+    .conv1_3_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address0),
+    .conv1_3_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce0),
     .conv1_3_q0(conv1_3_q0),
-    .conv1_3_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address1),
-    .conv1_3_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce1),
+    .conv1_3_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address1),
+    .conv1_3_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce1),
     .conv1_3_q1(conv1_3_q1),
-    .conv1_3_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address2),
-    .conv1_3_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce2),
+    .conv1_3_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address2),
+    .conv1_3_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce2),
     .conv1_3_q2(conv1_3_q2),
-    .conv1_3_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address3),
-    .conv1_3_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce3),
+    .conv1_3_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address3),
+    .conv1_3_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce3),
     .conv1_3_q3(conv1_3_q3),
-    .conv1_4_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address0),
-    .conv1_4_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce0),
+    .conv1_4_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address0),
+    .conv1_4_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce0),
     .conv1_4_q0(conv1_4_q0),
-    .conv1_4_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address1),
-    .conv1_4_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce1),
+    .conv1_4_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address1),
+    .conv1_4_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce1),
     .conv1_4_q1(conv1_4_q1),
-    .conv1_4_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address2),
-    .conv1_4_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce2),
+    .conv1_4_address2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address2),
+    .conv1_4_ce2(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce2),
     .conv1_4_q2(conv1_4_q2),
-    .conv1_4_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address3),
-    .conv1_4_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce3),
+    .conv1_4_address3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address3),
+    .conv1_4_ce3(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce3),
     .conv1_4_q3(conv1_4_q3),
-    .p1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_address0),
-    .p1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_ce0),
-    .p1_we0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_we0),
-    .p1_d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_d0)
+    .p1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_address0),
+    .p1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_ce0),
+    .p1_we0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_we0),
+    .p1_d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_d0)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32 grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_ready),
-    .c2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address0),
-    .c2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_ready),
+    .c2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address0),
+    .c2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce0),
     .c2_q0(c2_q0),
-    .c2_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address1),
-    .c2_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce1),
+    .c2_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address1),
+    .c2_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce1),
     .c2_q1(c2_q1),
-    .c2_1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address0),
-    .c2_1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce0),
+    .c2_1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address0),
+    .c2_1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce0),
     .c2_1_q0(c2_1_q0),
-    .c2_1_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address1),
-    .c2_1_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce1),
+    .c2_1_address1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address1),
+    .c2_1_ce1(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce1),
     .c2_1_q1(c2_1_q1),
-    .p2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_address0),
-    .p2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_ce0),
-    .p2_we0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_we0),
-    .p2_d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_d0)
+    .p2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_address0),
+    .p2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_ce0),
+    .p2_we0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_we0),
+    .p2_d0(grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_d0)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6 grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6 grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_ready),
-    .sext_ln18(conv2_b_load_reg_1067),
-    .select_ln18_3(select_ln18_3_reg_1020),
-    .select_ln19_2(select_ln19_2_reg_1046),
-    .tmp2_cast_mid1125(select_ln19_2_reg_1046),
-    .select_ln19(select_ln19_reg_1072),
-    .p1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_address0),
-    .p1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_ready),
+    .sext_ln18(conv2_b_load_reg_1069),
+    .select_ln18_3(select_ln18_3_reg_1022),
+    .select_ln19_2(select_ln19_2_reg_1048),
+    .tmp2_cast_mid1125(select_ln19_2_reg_1048),
+    .select_ln19(select_ln19_reg_1074),
+    .p1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_address0),
+    .p1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_ce0),
     .p1_q0(p1_q0),
-    .acc_5_out(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_acc_5_out),
-    .acc_5_out_ap_vld(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_acc_5_out_ap_vld)
+    .acc_5_out(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_acc_5_out),
+    .acc_5_out_ap_vld(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_acc_5_out_ap_vld)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_2 grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_2 grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_ready),
-    .sext_ln59(acc_reg_1117),
-    .f1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_address0),
-    .f1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_ce0),
-    .f1_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_we0),
-    .f1_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_d0),
-    .zext_ln58(o_5_reg_1097),
-    .p2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_address0),
-    .p2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_ready),
+    .sext_ln59(acc_reg_1119),
+    .f1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_address0),
+    .f1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_ce0),
+    .f1_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_we0),
+    .f1_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_d0),
+    .zext_ln58(o_5_reg_1099),
+    .p2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_address0),
+    .p2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_ce0),
     .p2_q0(p2_q0),
-    .phi_mul(phi_mul_load_reg_1092)
+    .phi_mul(phi_mul_load_reg_1094)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_23 grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_23 grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_ready),
-    .sext_ln59_1(acc_6_reg_1151),
-    .f2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_address0),
-    .f2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_ce0),
-    .f2_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_we0),
-    .f2_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_d0),
-    .zext_ln58_2(o_6_reg_1122),
-    .f1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_address0),
-    .f1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_ready),
+    .sext_ln59_1(acc_6_reg_1153),
+    .f2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_address0),
+    .f2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_ce0),
+    .f2_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_we0),
+    .f2_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_d0),
+    .zext_ln58_2(o_6_reg_1124),
+    .f1_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_address0),
+    .f1_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_ce0),
     .f1_q0(f1_q0),
-    .empty(empty_71_reg_1156)
+    .empty(empty_71_reg_1158)
 );
 
-lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_24 grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347(
+lenet_tail_classify_tail_Pipeline_VITIS_LOOP_60_24 grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start),
-    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_done),
-    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_idle),
-    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_ready),
-    .sext_ln59_2(acc_7_reg_1179),
-    .scores_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_address0),
-    .scores_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_ce0),
-    .scores_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_we0),
-    .scores_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_d0),
-    .zext_ln58_3(o_7_reg_1166),
-    .f2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_address0),
-    .f2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_ce0),
+    .ap_start(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start),
+    .ap_done(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_done),
+    .ap_idle(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_idle),
+    .ap_ready(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_ready),
+    .sext_ln59_2(acc_7_reg_1181),
+    .scores_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_address0),
+    .scores_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_ce0),
+    .scores_we0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_we0),
+    .scores_d0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_d0),
+    .zext_ln58_3(o_7_reg_1168),
+    .f2_address0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_address0),
+    .f2_ce0(grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_ce0),
     .f2_q0(f2_q0),
-    .phi_mul312(phi_mul312_load_reg_1161)
+    .phi_mul312(phi_mul312_load_reg_1163)
 );
 
-lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1 #(
+lenet_tail_mac_muladd_23s_15ns_24ns_38_4_1 #(
     .ID( 1 ),
     .NUM_STAGE( 4 ),
     .din0_WIDTH( 23 ),
     .din1_WIDTH( 15 ),
-    .din2_WIDTH( 23 ),
+    .din2_WIDTH( 24 ),
     .dout_WIDTH( 38 ))
-mac_muladd_23s_15ns_23ns_38_4_1_U76(
+mac_muladd_23s_15ns_24ns_38_4_1_U76(
     .clk(ap_clk),
     .reset(ap_rst),
-    .din0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_acc_5_out),
-    .din1(grp_fu_951_p1),
-    .din2(grp_fu_951_p2),
+    .din0(grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_acc_5_out),
+    .din1(grp_fu_953_p1),
+    .din2(grp_fu_953_p2),
     .ce(1'b1),
-    .dout(grp_fu_951_p3)
+    .dout(grp_fu_953_p3)
 );
 
 always @ (posedge ap_clk) begin
@@ -826,223 +826,223 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state4)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg <= 1'b0;
+            grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg <= 1'b0;
     end else begin
-        if (((icmp_ln18_fu_453_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg <= 1'b0;
+        if (((icmp_ln18_fu_455_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg <= 1'b0;
     end else begin
         if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg <= 1'b0;
+            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state15)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg <= 1'b0;
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state18)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg <= 1'b0;
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg <= 1'b0;
+        grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state12)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg <= 1'b1;
-        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_ready == 1'b1)) begin
-            grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg <= 1'b0;
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg <= 1'b1;
+        end else if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_ready == 1'b1)) begin
+            grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        indvar_flatten163_fu_150 <= 8'd0;
+        indvar_flatten163_fu_152 <= 8'd0;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
-        indvar_flatten163_fu_150 <= select_ln19_3_fu_779_p3;
+        indvar_flatten163_fu_152 <= select_ln19_3_fu_781_p3;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        indvar_flatten191_fu_158 <= 11'd0;
+        indvar_flatten191_fu_160 <= 11'd0;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
-        indvar_flatten191_fu_158 <= add_ln18_reg_1006;
+        indvar_flatten191_fu_160 <= add_ln18_reg_1008;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln18_fu_453_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
-        o_1_fu_194 <= 7'd0;
-    end else if (((icmp_ln58_fu_820_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state11))) begin
-        o_1_fu_194 <= add_ln58_fu_826_p2;
+    if (((icmp_ln18_fu_455_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
+        o_1_fu_196 <= 7'd0;
+    end else if (((icmp_ln58_fu_822_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state11))) begin
+        o_1_fu_196 <= add_ln58_fu_828_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln58_fu_820_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state11))) begin
-        o_2_fu_198 <= 7'd0;
-    end else if (((icmp_ln58_1_fu_855_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state14))) begin
-        o_2_fu_198 <= add_ln58_1_fu_861_p2;
+    if (((icmp_ln58_fu_822_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state11))) begin
+        o_2_fu_200 <= 7'd0;
+    end else if (((icmp_ln58_1_fu_857_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state14))) begin
+        o_2_fu_200 <= add_ln58_1_fu_863_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln58_1_fu_855_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
-        o_3_fu_206 <= 3'd0;
-    end else if (((icmp_ln58_2_fu_924_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state17))) begin
-        o_3_fu_206 <= add_ln58_2_fu_930_p2;
+    if (((icmp_ln58_1_fu_857_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
+        o_3_fu_208 <= 3'd0;
+    end else if (((icmp_ln58_2_fu_926_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state17))) begin
+        o_3_fu_208 <= add_ln58_2_fu_932_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        o_fu_154 <= 5'd0;
+        o_fu_156 <= 5'd0;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
-        o_fu_154 <= select_ln18_4_reg_1025;
+        o_fu_156 <= select_ln18_4_reg_1027;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln58_1_fu_855_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
-        phi_mul312_fu_202 <= 9'd0;
-    end else if (((icmp_ln58_2_fu_924_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state17))) begin
-        phi_mul312_fu_202 <= add_ln58_4_fu_918_p2;
+    if (((icmp_ln58_1_fu_857_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
+        phi_mul312_fu_204 <= 9'd0;
+    end else if (((icmp_ln58_2_fu_926_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state17))) begin
+        phi_mul312_fu_204 <= add_ln58_4_fu_920_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln18_fu_453_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
-        phi_mul_fu_190 <= 16'd0;
-    end else if (((icmp_ln58_fu_820_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state11))) begin
-        phi_mul_fu_190 <= add_ln58_3_fu_814_p2;
+    if (((icmp_ln18_fu_455_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
+        phi_mul_fu_192 <= 16'd0;
+    end else if (((icmp_ln58_fu_822_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state11))) begin
+        phi_mul_fu_192 <= add_ln58_3_fu_816_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        x_fu_142 <= 4'd0;
+        x_fu_144 <= 4'd0;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
-        x_fu_142 <= add_ln20_fu_768_p2;
+        x_fu_144 <= add_ln20_fu_770_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        y_1_fu_146 <= 4'd0;
+        y_1_fu_148 <= 4'd0;
     end else if ((1'b1 == ap_CS_fsm_state9)) begin
-        y_1_fu_146 <= select_ln19_2_reg_1046;
+        y_1_fu_148 <= select_ln19_2_reg_1048;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state15)) begin
-        acc_6_reg_1151 <= fc2_b_q0;
-        empty_71_reg_1156[13 : 3] <= empty_71_fu_905_p2[13 : 3];
+        acc_6_reg_1153 <= fc2_b_q0;
+        empty_71_reg_1158[13 : 3] <= empty_71_fu_907_p2[13 : 3];
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state18)) begin
-        acc_7_reg_1179 <= fc3_b_q0;
+        acc_7_reg_1181 <= fc3_b_q0;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state12)) begin
-        acc_reg_1117 <= fc1_b_q0;
+        acc_reg_1119 <= fc1_b_q0;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state3)) begin
-        add_ln18_reg_1006 <= add_ln18_fu_459_p2;
+        add_ln18_reg_1008 <= add_ln18_fu_461_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state4)) begin
-        add_ln34_reg_1078 <= add_ln34_fu_691_p2;
-        conv2_b_load_reg_1067 <= conv2_b_q0;
-        select_ln19_reg_1072 <= select_ln19_fu_653_p3;
-        trunc_ln34_reg_1083 <= trunc_ln34_fu_697_p1;
+        add_ln34_reg_1080 <= add_ln34_fu_693_p2;
+        conv2_b_load_reg_1069 <= conv2_b_q0;
+        select_ln19_reg_1074 <= select_ln19_fu_655_p3;
+        trunc_ln34_reg_1085 <= trunc_ln34_fu_699_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln18_fu_453_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
-        and_ln18_reg_1035 <= and_ln18_fu_591_p2;
-        icmp_ln19_reg_1014 <= icmp_ln19_fu_468_p2;
-        select_ln18_3_reg_1020[7 : 1] <= select_ln18_3_fu_544_p3[7 : 1];
-        select_ln18_4_reg_1025 <= select_ln18_4_fu_552_p3;
-        select_ln19_1_reg_1040 <= select_ln19_1_fu_623_p3;
-        select_ln19_2_reg_1046 <= select_ln19_2_fu_631_p3;
+    if (((icmp_ln18_fu_455_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
+        and_ln18_reg_1037 <= and_ln18_fu_593_p2;
+        icmp_ln19_reg_1016 <= icmp_ln19_fu_470_p2;
+        select_ln18_3_reg_1022[7 : 1] <= select_ln18_3_fu_546_p3[7 : 1];
+        select_ln18_4_reg_1027 <= select_ln18_4_fu_554_p3;
+        select_ln19_1_reg_1042 <= select_ln19_1_fu_625_p3;
+        select_ln19_2_reg_1048 <= select_ln19_2_fu_633_p3;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state11)) begin
-        o_5_reg_1097 <= o_1_fu_194;
-        phi_mul_load_reg_1092 <= phi_mul_fu_190;
+        o_5_reg_1099 <= o_1_fu_196;
+        phi_mul_load_reg_1094 <= phi_mul_fu_192;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state14)) begin
-        o_6_reg_1122 <= o_2_fu_198;
+        o_6_reg_1124 <= o_2_fu_200;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state17)) begin
-        o_7_reg_1166 <= o_3_fu_206;
-        phi_mul312_load_reg_1161 <= phi_mul312_fu_202;
+        o_7_reg_1168 <= o_3_fu_208;
+        phi_mul312_load_reg_1163 <= phi_mul312_fu_204;
     end
 end
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_done == 1'b0)) begin
         ap_ST_fsm_state10_blk = 1'b1;
     end else begin
         ap_ST_fsm_state10_blk = 1'b0;
@@ -1054,7 +1054,7 @@ assign ap_ST_fsm_state11_blk = 1'b0;
 assign ap_ST_fsm_state12_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_done == 1'b0)) begin
         ap_ST_fsm_state13_blk = 1'b1;
     end else begin
         ap_ST_fsm_state13_blk = 1'b0;
@@ -1066,7 +1066,7 @@ assign ap_ST_fsm_state14_blk = 1'b0;
 assign ap_ST_fsm_state15_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_done == 1'b0)) begin
         ap_ST_fsm_state16_blk = 1'b1;
     end else begin
         ap_ST_fsm_state16_blk = 1'b0;
@@ -1078,7 +1078,7 @@ assign ap_ST_fsm_state17_blk = 1'b0;
 assign ap_ST_fsm_state18_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_done == 1'b0)) begin
         ap_ST_fsm_state19_blk = 1'b1;
     end else begin
         ap_ST_fsm_state19_blk = 1'b0;
@@ -1094,7 +1094,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_done == 1'b0)) begin
         ap_ST_fsm_state2_blk = 1'b1;
     end else begin
         ap_ST_fsm_state2_blk = 1'b0;
@@ -1106,7 +1106,7 @@ assign ap_ST_fsm_state3_blk = 1'b0;
 assign ap_ST_fsm_state4_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_done == 1'b0)) begin
+    if ((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_done == 1'b0)) begin
         ap_ST_fsm_state5_blk = 1'b1;
     end else begin
         ap_ST_fsm_state5_blk = 1'b0;
@@ -1122,7 +1122,7 @@ assign ap_ST_fsm_state8_blk = 1'b0;
 assign ap_ST_fsm_state9_blk = 1'b0;
 
 always @ (*) begin
-    if ((((ap_start == 1'b0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln58_2_fu_924_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17)))) begin
+    if ((((ap_start == 1'b0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln58_2_fu_926_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17)))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = 1'b0;
@@ -1138,7 +1138,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((icmp_ln58_2_fu_924_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17))) begin
+    if (((icmp_ln58_2_fu_926_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17))) begin
         ap_ready = 1'b1;
     end else begin
         ap_ready = 1'b0;
@@ -1147,9 +1147,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state9)) begin
-        c2_1_address0 = zext_ln34_2_fu_763_p1;
+        c2_1_address0 = zext_ln34_2_fu_765_p1;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_address0;
+        c2_1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_address0;
     end else begin
         c2_1_address0 = 'bx;
     end
@@ -1159,7 +1159,7 @@ always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state9)) begin
         c2_1_ce0 = 1'b1;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce0;
+        c2_1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce0;
     end else begin
         c2_1_ce0 = 1'b0;
     end
@@ -1167,14 +1167,14 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_1_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_1_ce1;
+        c2_1_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_1_ce1;
     end else begin
         c2_1_ce1 = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((trunc_ln34_reg_1083 == 1'd1) & (1'b1 == ap_CS_fsm_state9))) begin
+    if (((trunc_ln34_reg_1085 == 1'd1) & (1'b1 == ap_CS_fsm_state9))) begin
         c2_1_we0 = 1'b1;
     end else begin
         c2_1_we0 = 1'b0;
@@ -1183,9 +1183,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state9)) begin
-        c2_address0 = zext_ln34_2_fu_763_p1;
+        c2_address0 = zext_ln34_2_fu_765_p1;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_address0;
+        c2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_address0;
     end else begin
         c2_address0 = 'bx;
     end
@@ -1195,7 +1195,7 @@ always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state9)) begin
         c2_ce0 = 1'b1;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce0;
+        c2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce0;
     end else begin
         c2_ce0 = 1'b0;
     end
@@ -1203,14 +1203,14 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state10)) begin
-        c2_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_c2_ce1;
+        c2_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_c2_ce1;
     end else begin
         c2_ce1 = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((trunc_ln34_reg_1083 == 1'd0) & (1'b1 == ap_CS_fsm_state9))) begin
+    if (((trunc_ln34_reg_1085 == 1'd0) & (1'b1 == ap_CS_fsm_state9))) begin
         c2_we0 = 1'b1;
     end else begin
         c2_we0 = 1'b0;
@@ -1227,9 +1227,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state16)) begin
-        f1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_address0;
+        f1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_address0;
     end else if ((1'b1 == ap_CS_fsm_state13)) begin
-        f1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_address0;
+        f1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_address0;
     end else begin
         f1_address0 = 'bx;
     end
@@ -1237,9 +1237,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state16)) begin
-        f1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f1_ce0;
+        f1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f1_ce0;
     end else if ((1'b1 == ap_CS_fsm_state13)) begin
-        f1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_ce0;
+        f1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_ce0;
     end else begin
         f1_ce0 = 1'b0;
     end
@@ -1247,7 +1247,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state13)) begin
-        f1_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_f1_we0;
+        f1_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_f1_we0;
     end else begin
         f1_we0 = 1'b0;
     end
@@ -1255,9 +1255,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state19)) begin
-        f2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_address0;
+        f2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_address0;
     end else if ((1'b1 == ap_CS_fsm_state16)) begin
-        f2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_address0;
+        f2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_address0;
     end else begin
         f2_address0 = 'bx;
     end
@@ -1265,9 +1265,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state19)) begin
-        f2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_f2_ce0;
+        f2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_f2_ce0;
     end else if ((1'b1 == ap_CS_fsm_state16)) begin
-        f2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_ce0;
+        f2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_ce0;
     end else begin
         f2_ce0 = 1'b0;
     end
@@ -1275,7 +1275,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state16)) begin
-        f2_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_f2_we0;
+        f2_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_f2_we0;
     end else begin
         f2_we0 = 1'b0;
     end
@@ -1307,9 +1307,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        p1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_address0;
+        p1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_address0;
     end else if ((1'b1 == ap_CS_fsm_state2)) begin
-        p1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_address0;
+        p1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_address0;
     end else begin
         p1_address0 = 'bx;
     end
@@ -1317,9 +1317,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        p1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_p1_ce0;
+        p1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_p1_ce0;
     end else if ((1'b1 == ap_CS_fsm_state2)) begin
-        p1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_ce0;
+        p1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_ce0;
     end else begin
         p1_ce0 = 1'b0;
     end
@@ -1327,7 +1327,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        p1_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_p1_we0;
+        p1_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_p1_we0;
     end else begin
         p1_we0 = 1'b0;
     end
@@ -1335,9 +1335,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state13)) begin
-        p2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_address0;
+        p2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_address0;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        p2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_address0;
+        p2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_address0;
     end else begin
         p2_address0 = 'bx;
     end
@@ -1345,9 +1345,9 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state13)) begin
-        p2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_p2_ce0;
+        p2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_p2_ce0;
     end else if ((1'b1 == ap_CS_fsm_state10)) begin
-        p2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_ce0;
+        p2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_ce0;
     end else begin
         p2_ce0 = 1'b0;
     end
@@ -1355,7 +1355,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state10)) begin
-        p2_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_p2_we0;
+        p2_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_p2_we0;
     end else begin
         p2_we0 = 1'b0;
     end
@@ -1371,14 +1371,14 @@ always @ (*) begin
             end
         end
         ap_ST_fsm_state2 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state2;
             end
         end
         ap_ST_fsm_state3 : begin
-            if (((icmp_ln18_fu_453_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
+            if (((icmp_ln18_fu_455_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
                 ap_NS_fsm = ap_ST_fsm_state10;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state4;
@@ -1388,7 +1388,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state5;
         end
         ap_ST_fsm_state5 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state5))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state5))) begin
                 ap_NS_fsm = ap_ST_fsm_state6;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state5;
@@ -1407,14 +1407,14 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state3;
         end
         ap_ST_fsm_state10 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state10))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state10))) begin
                 ap_NS_fsm = ap_ST_fsm_state11;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state10;
             end
         end
         ap_ST_fsm_state11 : begin
-            if (((icmp_ln58_fu_820_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state11))) begin
+            if (((icmp_ln58_fu_822_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state11))) begin
                 ap_NS_fsm = ap_ST_fsm_state14;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state12;
@@ -1424,14 +1424,14 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state13;
         end
         ap_ST_fsm_state13 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state13))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state13))) begin
                 ap_NS_fsm = ap_ST_fsm_state11;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state13;
             end
         end
         ap_ST_fsm_state14 : begin
-            if (((icmp_ln58_1_fu_855_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
+            if (((icmp_ln58_1_fu_857_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state14))) begin
                 ap_NS_fsm = ap_ST_fsm_state17;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state15;
@@ -1441,14 +1441,14 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state16;
         end
         ap_ST_fsm_state16 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state16))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state16))) begin
                 ap_NS_fsm = ap_ST_fsm_state14;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state16;
             end
         end
         ap_ST_fsm_state17 : begin
-            if (((icmp_ln58_2_fu_924_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17))) begin
+            if (((icmp_ln58_2_fu_926_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state17))) begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state18;
@@ -1458,7 +1458,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state19;
         end
         ap_ST_fsm_state19 : begin
-            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state19))) begin
+            if (((grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state19))) begin
                 ap_NS_fsm = ap_ST_fsm_state17;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state19;
@@ -1470,31 +1470,31 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln18_1_fu_482_p2 = (o_fu_154 + 5'd1);
+assign add_ln18_1_fu_484_p2 = (o_fu_156 + 5'd1);
 
-assign add_ln18_fu_459_p2 = (indvar_flatten191_fu_158 + 11'd1);
+assign add_ln18_fu_461_p2 = (indvar_flatten191_fu_160 + 11'd1);
 
-assign add_ln19_1_fu_773_p2 = (indvar_flatten163_fu_150 + 8'd1);
+assign add_ln19_1_fu_775_p2 = (indvar_flatten163_fu_152 + 8'd1);
 
-assign add_ln19_fu_597_p2 = (select_ln18_fu_474_p3 + 4'd1);
+assign add_ln19_fu_599_p2 = (select_ln18_fu_476_p3 + 4'd1);
 
-assign add_ln20_fu_768_p2 = (select_ln19_reg_1072 + 4'd1);
+assign add_ln20_fu_770_p2 = (select_ln19_reg_1074 + 4'd1);
 
-assign add_ln34_1_fu_682_p2 = (select_ln19_1_reg_1040 + zext_ln34_fu_678_p1);
+assign add_ln34_1_fu_684_p2 = (select_ln19_1_reg_1042 + zext_ln34_fu_680_p1);
 
-assign add_ln34_fu_691_p2 = (zext_ln34_1_fu_687_p1 + shl_ln34_mid2_fu_661_p3);
+assign add_ln34_fu_693_p2 = (zext_ln34_1_fu_689_p1 + shl_ln34_mid2_fu_663_p3);
 
-assign add_ln58_1_fu_861_p2 = (o_2_fu_198 + 7'd1);
+assign add_ln58_1_fu_863_p2 = (o_2_fu_200 + 7'd1);
 
-assign add_ln58_2_fu_930_p2 = (o_3_fu_206 + 3'd1);
+assign add_ln58_2_fu_932_p2 = (o_3_fu_208 + 3'd1);
 
-assign add_ln58_3_fu_814_p2 = (phi_mul_fu_190 + 16'd400);
+assign add_ln58_3_fu_816_p2 = (phi_mul_fu_192 + 16'd400);
 
-assign add_ln58_4_fu_918_p2 = (phi_mul312_fu_202 + 9'd84);
+assign add_ln58_4_fu_920_p2 = (phi_mul312_fu_204 + 9'd84);
 
-assign add_ln58_fu_826_p2 = (o_1_fu_194 + 7'd1);
+assign add_ln58_fu_828_p2 = (o_1_fu_196 + 7'd1);
 
-assign and_ln18_fu_591_p2 = (xor_ln18_fu_579_p2 & icmp_ln20_fu_585_p2);
+assign and_ln18_fu_593_p2 = (xor_ln18_fu_581_p2 & icmp_ln20_fu_587_p2);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -1532,253 +1532,253 @@ assign ap_CS_fsm_state8 = ap_CS_fsm[32'd7];
 
 assign ap_CS_fsm_state9 = ap_CS_fsm[32'd8];
 
-assign conv1_0_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address0;
+assign conv1_0_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address0;
 
-assign conv1_0_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address1;
+assign conv1_0_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address1;
 
-assign conv1_0_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address2;
+assign conv1_0_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address2;
 
-assign conv1_0_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_address3;
+assign conv1_0_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_address3;
 
-assign conv1_0_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce0;
+assign conv1_0_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce0;
 
-assign conv1_0_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce1;
+assign conv1_0_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce1;
 
-assign conv1_0_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce2;
+assign conv1_0_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce2;
 
-assign conv1_0_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_0_ce3;
+assign conv1_0_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_0_ce3;
 
-assign conv1_1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address0;
+assign conv1_1_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address0;
 
-assign conv1_1_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address1;
+assign conv1_1_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address1;
 
-assign conv1_1_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address2;
+assign conv1_1_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address2;
 
-assign conv1_1_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_address3;
+assign conv1_1_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_address3;
 
-assign conv1_1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce0;
+assign conv1_1_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce0;
 
-assign conv1_1_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce1;
+assign conv1_1_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce1;
 
-assign conv1_1_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce2;
+assign conv1_1_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce2;
 
-assign conv1_1_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_1_ce3;
+assign conv1_1_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_1_ce3;
 
-assign conv1_2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address0;
+assign conv1_2_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address0;
 
-assign conv1_2_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address1;
+assign conv1_2_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address1;
 
-assign conv1_2_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address2;
+assign conv1_2_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address2;
 
-assign conv1_2_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_address3;
+assign conv1_2_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_address3;
 
-assign conv1_2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce0;
+assign conv1_2_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce0;
 
-assign conv1_2_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce1;
+assign conv1_2_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce1;
 
-assign conv1_2_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce2;
+assign conv1_2_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce2;
 
-assign conv1_2_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_2_ce3;
+assign conv1_2_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_2_ce3;
 
-assign conv1_3_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address0;
+assign conv1_3_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address0;
 
-assign conv1_3_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address1;
+assign conv1_3_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address1;
 
-assign conv1_3_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address2;
+assign conv1_3_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address2;
 
-assign conv1_3_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_address3;
+assign conv1_3_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_address3;
 
-assign conv1_3_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce0;
+assign conv1_3_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce0;
 
-assign conv1_3_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce1;
+assign conv1_3_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce1;
 
-assign conv1_3_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce2;
+assign conv1_3_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce2;
 
-assign conv1_3_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_3_ce3;
+assign conv1_3_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_3_ce3;
 
-assign conv1_4_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address0;
+assign conv1_4_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address0;
 
-assign conv1_4_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address1;
+assign conv1_4_address1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address1;
 
-assign conv1_4_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address2;
+assign conv1_4_address2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address2;
 
-assign conv1_4_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_address3;
+assign conv1_4_address3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_address3;
 
-assign conv1_4_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce0;
+assign conv1_4_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce0;
 
-assign conv1_4_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce1;
+assign conv1_4_ce1 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce1;
 
-assign conv1_4_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce2;
+assign conv1_4_ce2 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce2;
 
-assign conv1_4_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_conv1_4_ce3;
+assign conv1_4_ce3 = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_conv1_4_ce3;
 
-assign conv2_b_address0 = zext_ln18_2_fu_560_p1;
+assign conv2_b_address0 = zext_ln18_2_fu_562_p1;
 
-assign empty_63_fu_413_p2 = o_fu_154 << 5'd1;
+assign empty_63_fu_415_p2 = o_fu_156 << 5'd1;
 
-assign empty_64_fu_427_p2 = (p_shl12_cast_fu_409_p1 - p_shl13_cast_fu_423_p1);
+assign empty_64_fu_429_p2 = (p_shl12_cast_fu_411_p1 - p_shl13_cast_fu_425_p1);
 
-assign empty_65_fu_447_p2 = (tmp1_cast_fu_443_p1 + p_shl12_cast_fu_409_p1);
+assign empty_65_fu_449_p2 = (tmp1_cast_fu_445_p1 + p_shl12_cast_fu_411_p1);
 
-assign empty_67_fu_488_p1 = add_ln18_1_fu_482_p2[3:0];
+assign empty_67_fu_490_p1 = add_ln18_1_fu_484_p2[3:0];
 
-assign empty_68_fu_516_p2 = add_ln18_1_fu_482_p2 << 5'd1;
+assign empty_68_fu_518_p2 = add_ln18_1_fu_484_p2 << 5'd1;
 
-assign empty_71_fu_905_p2 = (p_shl_fu_887_p3 - p_shl33_cast_fu_901_p1);
+assign empty_71_fu_907_p2 = (p_shl_fu_889_p3 - p_shl33_cast_fu_903_p1);
 
-assign empty_fu_397_p1 = o_fu_154[3:0];
+assign empty_fu_399_p1 = o_fu_156[3:0];
 
-assign fc1_b_address0 = zext_ln58_fu_832_p1;
+assign fc1_b_address0 = zext_ln58_fu_834_p1;
 
-assign fc2_b_address0 = zext_ln58_1_fu_867_p1;
+assign fc2_b_address0 = zext_ln58_1_fu_869_p1;
 
-assign fc3_b_address0 = zext_ln58_2_fu_936_p1;
+assign fc3_b_address0 = zext_ln58_2_fu_938_p1;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_309_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_22_4_VITIS_LOOP_23_5_VITIS_LOOP_24_6_fu_311_ap_start_reg;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_302_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_32_fu_304_ap_start_reg;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_286_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_42_1_VITIS_LOOP_43_2_VITIS_LOOP_44_3_fu_288_ap_start_reg;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_335_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_23_fu_337_ap_start_reg;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_ap_start_reg;
 
-assign grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_323_ap_start_reg;
+assign grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start = grp_classify_tail_Pipeline_VITIS_LOOP_60_2_fu_325_ap_start_reg;
 
-assign grp_fu_951_p1 = 38'd23484;
+assign grp_fu_953_p1 = 38'd31714;
 
-assign grp_fu_951_p2 = 38'd4194304;
+assign grp_fu_953_p2 = 38'd8388608;
 
-assign icmp_ln10_fu_724_p2 = (($signed(tmp_12_fu_715_p4) > $signed(8'd0)) ? 1'b1 : 1'b0);
+assign icmp_ln10_fu_726_p2 = (($signed(tmp_12_fu_717_p4) > $signed(7'd0)) ? 1'b1 : 1'b0);
 
-assign icmp_ln18_fu_453_p2 = ((indvar_flatten191_fu_158 == 11'd1600) ? 1'b1 : 1'b0);
+assign icmp_ln18_fu_455_p2 = ((indvar_flatten191_fu_160 == 11'd1600) ? 1'b1 : 1'b0);
 
-assign icmp_ln19_fu_468_p2 = ((indvar_flatten163_fu_150 == 8'd100) ? 1'b1 : 1'b0);
+assign icmp_ln19_fu_470_p2 = ((indvar_flatten163_fu_152 == 8'd100) ? 1'b1 : 1'b0);
 
-assign icmp_ln20_fu_585_p2 = ((x_fu_142 == 4'd10) ? 1'b1 : 1'b0);
+assign icmp_ln20_fu_587_p2 = ((x_fu_144 == 4'd10) ? 1'b1 : 1'b0);
 
-assign icmp_ln58_1_fu_855_p2 = ((o_2_fu_198 == 7'd84) ? 1'b1 : 1'b0);
+assign icmp_ln58_1_fu_857_p2 = ((o_2_fu_200 == 7'd84) ? 1'b1 : 1'b0);
 
-assign icmp_ln58_2_fu_924_p2 = ((o_3_fu_206 == 3'd6) ? 1'b1 : 1'b0);
+assign icmp_ln58_2_fu_926_p2 = ((o_3_fu_208 == 3'd6) ? 1'b1 : 1'b0);
 
-assign icmp_ln58_fu_820_p2 = ((o_1_fu_194 == 7'd120) ? 1'b1 : 1'b0);
+assign icmp_ln58_fu_822_p2 = ((o_1_fu_196 == 7'd120) ? 1'b1 : 1'b0);
 
-assign lshr_ln_fu_668_p4 = {{select_ln19_fu_653_p3[3:1]}};
+assign lshr_ln_fu_670_p4 = {{select_ln19_fu_655_p3[3:1]}};
 
-assign or_ln19_fu_649_p2 = (icmp_ln19_reg_1014 | and_ln18_reg_1035);
+assign or_ln19_fu_651_p2 = (icmp_ln19_reg_1016 | and_ln18_reg_1037);
 
-assign or_ln9_fu_747_p2 = (tmp_fu_708_p3 | icmp_ln10_fu_724_p2);
+assign or_ln9_fu_749_p2 = (tmp_fu_710_p3 | icmp_ln10_fu_726_p2);
 
-assign p_mid1161_fu_617_p2 = (tmp1_cast_mid1_fu_613_p1 + zext_ln18_fu_512_p1);
+assign p_mid1161_fu_619_p2 = (tmp1_cast_mid1_fu_615_p1 + zext_ln18_fu_514_p1);
 
-assign p_mid1175_fu_538_p2 = (p_shl12_cast_mid1_fu_500_p1 - p_shl13_cast_mid1_fu_534_p1);
+assign p_mid1175_fu_540_p2 = (p_shl12_cast_mid1_fu_502_p1 - p_shl13_cast_mid1_fu_536_p1);
 
-assign p_mid1183_fu_565_p2 = (p_shl13_cast_mid1_fu_534_p1 + p_shl12_cast_mid1_fu_500_p1);
+assign p_mid1183_fu_567_p2 = (p_shl13_cast_mid1_fu_536_p1 + p_shl12_cast_mid1_fu_502_p1);
 
-assign p_shl12_cast_fu_409_p1 = p_shl1_fu_401_p3;
+assign p_shl12_cast_fu_411_p1 = p_shl1_fu_403_p3;
 
-assign p_shl12_cast_mid1_fu_500_p1 = p_shl12_mid1_fu_492_p3;
+assign p_shl12_cast_mid1_fu_502_p1 = p_shl12_mid1_fu_494_p3;
 
-assign p_shl12_mid1_fu_492_p3 = {{empty_67_fu_488_p1}, {3'd0}};
+assign p_shl12_mid1_fu_494_p3 = {{empty_67_fu_490_p1}, {3'd0}};
 
-assign p_shl13_cast17_fu_419_p1 = empty_63_fu_413_p2;
+assign p_shl13_cast17_fu_421_p1 = empty_63_fu_415_p2;
 
-assign p_shl13_cast_fu_423_p1 = empty_63_fu_413_p2;
+assign p_shl13_cast_fu_425_p1 = empty_63_fu_415_p2;
 
-assign p_shl13_cast_mid1_fu_534_p1 = empty_68_fu_516_p2;
+assign p_shl13_cast_mid1_fu_536_p1 = empty_68_fu_518_p2;
 
-assign p_shl1_fu_401_p3 = {{empty_fu_397_p1}, {3'd0}};
+assign p_shl1_fu_403_p3 = {{empty_fu_399_p1}, {3'd0}};
 
-assign p_shl33_cast_fu_901_p1 = p_shl7_fu_894_p3;
+assign p_shl33_cast_fu_903_p1 = p_shl7_fu_896_p3;
 
-assign p_shl7_fu_894_p3 = {{o_6_reg_1122}, {3'd0}};
+assign p_shl7_fu_896_p3 = {{o_6_reg_1124}, {3'd0}};
 
-assign p_shl_fu_887_p3 = {{o_6_reg_1122}, {7'd0}};
+assign p_shl_fu_889_p3 = {{o_6_reg_1124}, {7'd0}};
 
-assign scores_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_address0;
+assign scores_address0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_address0;
 
-assign scores_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_ce0;
+assign scores_ce0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_ce0;
 
-assign scores_d0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_d0;
+assign scores_d0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_d0;
 
-assign scores_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_347_scores_we0;
+assign scores_we0 = grp_classify_tail_Pipeline_VITIS_LOOP_60_24_fu_349_scores_we0;
 
-assign select_ln18_1_fu_504_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? p_shl12_mid1_fu_492_p3 : p_shl1_fu_401_p3);
+assign select_ln18_1_fu_506_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? p_shl12_mid1_fu_494_p3 : p_shl1_fu_403_p3);
 
-assign select_ln18_2_fu_522_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? empty_68_fu_516_p2 : empty_63_fu_413_p2);
+assign select_ln18_2_fu_524_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? empty_68_fu_518_p2 : empty_63_fu_415_p2);
 
-assign select_ln18_3_fu_544_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? p_mid1175_fu_538_p2 : empty_64_fu_427_p2);
+assign select_ln18_3_fu_546_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? p_mid1175_fu_540_p2 : empty_64_fu_429_p2);
 
-assign select_ln18_4_fu_552_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? add_ln18_1_fu_482_p2 : o_fu_154);
+assign select_ln18_4_fu_554_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? add_ln18_1_fu_484_p2 : o_fu_156);
 
-assign select_ln18_5_fu_571_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? p_mid1183_fu_565_p2 : empty_65_fu_447_p2);
+assign select_ln18_5_fu_573_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? p_mid1183_fu_567_p2 : empty_65_fu_449_p2);
 
-assign select_ln18_fu_474_p3 = ((icmp_ln19_fu_468_p2[0:0] == 1'b1) ? 4'd0 : y_1_fu_146);
+assign select_ln18_fu_476_p3 = ((icmp_ln19_fu_470_p2[0:0] == 1'b1) ? 4'd0 : y_1_fu_148);
 
-assign select_ln19_1_fu_623_p3 = ((and_ln18_fu_591_p2[0:0] == 1'b1) ? p_mid1161_fu_617_p2 : select_ln18_5_fu_571_p3);
+assign select_ln19_1_fu_625_p3 = ((and_ln18_fu_593_p2[0:0] == 1'b1) ? p_mid1161_fu_619_p2 : select_ln18_5_fu_573_p3);
 
-assign select_ln19_2_fu_631_p3 = ((and_ln18_fu_591_p2[0:0] == 1'b1) ? add_ln19_fu_597_p2 : select_ln18_fu_474_p3);
+assign select_ln19_2_fu_633_p3 = ((and_ln18_fu_593_p2[0:0] == 1'b1) ? add_ln19_fu_599_p2 : select_ln18_fu_476_p3);
 
-assign select_ln19_3_fu_779_p3 = ((icmp_ln19_reg_1014[0:0] == 1'b1) ? 8'd1 : add_ln19_1_fu_773_p2);
+assign select_ln19_3_fu_781_p3 = ((icmp_ln19_reg_1016[0:0] == 1'b1) ? 8'd1 : add_ln19_1_fu_775_p2);
 
-assign select_ln19_fu_653_p3 = ((or_ln19_fu_649_p2[0:0] == 1'b1) ? 4'd0 : x_fu_142);
+assign select_ln19_fu_655_p3 = ((or_ln19_fu_651_p2[0:0] == 1'b1) ? 4'd0 : x_fu_144);
 
-assign select_ln9_1_fu_753_p3 = ((or_ln9_fu_747_p2[0:0] == 1'b1) ? select_ln9_fu_739_p3 : trunc_ln11_1_fu_730_p4);
+assign select_ln9_1_fu_755_p3 = ((or_ln9_fu_749_p2[0:0] == 1'b1) ? select_ln9_fu_741_p3 : trunc_ln11_1_fu_732_p4);
 
-assign select_ln9_fu_739_p3 = ((tmp_fu_708_p3[0:0] == 1'b1) ? 8'd0 : 8'd127);
+assign select_ln9_fu_741_p3 = ((tmp_fu_710_p3[0:0] == 1'b1) ? 8'd0 : 8'd127);
 
-assign shl_ln34_mid2_fu_661_p3 = {{select_ln19_1_reg_1040}, {2'd0}};
+assign shl_ln34_mid2_fu_663_p3 = {{select_ln19_1_reg_1042}, {2'd0}};
 
-assign tmp1_cast_fu_443_p1 = tmp1_fu_437_p2;
+assign tmp1_cast_fu_445_p1 = tmp1_fu_439_p2;
 
-assign tmp1_cast_mid1_fu_613_p1 = tmp1_mid1_fu_607_p2;
+assign tmp1_cast_mid1_fu_615_p1 = tmp1_mid1_fu_609_p2;
 
-assign tmp1_fu_437_p2 = (p_shl13_cast17_fu_419_p1 + zext_ln19_fu_433_p1);
+assign tmp1_fu_439_p2 = (p_shl13_cast17_fu_421_p1 + zext_ln19_fu_435_p1);
 
-assign tmp1_mid1_fu_607_p2 = (zext_ln18_1_fu_530_p1 + zext_ln19_1_fu_603_p1);
+assign tmp1_mid1_fu_609_p2 = (zext_ln18_1_fu_532_p1 + zext_ln19_1_fu_605_p1);
 
-assign tmp_12_fu_715_p1 = grp_fu_951_p3;
+assign tmp_12_fu_717_p1 = grp_fu_953_p3;
 
-assign tmp_12_fu_715_p4 = {{tmp_12_fu_715_p1[37:30]}};
+assign tmp_12_fu_717_p4 = {{tmp_12_fu_717_p1[37:31]}};
 
-assign tmp_fu_708_p1 = grp_fu_951_p3;
+assign tmp_fu_710_p1 = grp_fu_953_p3;
 
-assign tmp_fu_708_p3 = tmp_fu_708_p1[32'd37];
+assign tmp_fu_710_p3 = tmp_fu_710_p1[32'd37];
 
-assign trunc_ln11_1_fu_730_p1 = grp_fu_951_p3;
+assign trunc_ln11_1_fu_732_p1 = grp_fu_953_p3;
 
-assign trunc_ln11_1_fu_730_p4 = {{trunc_ln11_1_fu_730_p1[30:23]}};
+assign trunc_ln11_1_fu_732_p4 = {{trunc_ln11_1_fu_732_p1[31:24]}};
 
-assign trunc_ln34_fu_697_p1 = select_ln19_fu_653_p3[0:0];
+assign trunc_ln34_fu_699_p1 = select_ln19_fu_655_p3[0:0];
 
-assign xor_ln18_fu_579_p2 = (icmp_ln19_fu_468_p2 ^ 1'd1);
+assign xor_ln18_fu_581_p2 = (icmp_ln19_fu_470_p2 ^ 1'd1);
 
-assign zext_ln18_1_fu_530_p1 = select_ln18_2_fu_522_p3;
+assign zext_ln18_1_fu_532_p1 = select_ln18_2_fu_524_p3;
 
-assign zext_ln18_2_fu_560_p1 = select_ln18_4_fu_552_p3;
+assign zext_ln18_2_fu_562_p1 = select_ln18_4_fu_554_p3;
 
-assign zext_ln18_fu_512_p1 = select_ln18_1_fu_504_p3;
+assign zext_ln18_fu_514_p1 = select_ln18_1_fu_506_p3;
 
-assign zext_ln19_1_fu_603_p1 = add_ln19_fu_597_p2;
+assign zext_ln19_1_fu_605_p1 = add_ln19_fu_599_p2;
 
-assign zext_ln19_fu_433_p1 = y_1_fu_146;
+assign zext_ln19_fu_435_p1 = y_1_fu_148;
 
-assign zext_ln34_1_fu_687_p1 = add_ln34_1_fu_682_p2;
+assign zext_ln34_1_fu_689_p1 = add_ln34_1_fu_684_p2;
 
-assign zext_ln34_2_fu_763_p1 = add_ln34_reg_1078;
+assign zext_ln34_2_fu_765_p1 = add_ln34_reg_1080;
 
-assign zext_ln34_fu_678_p1 = lshr_ln_fu_668_p4;
+assign zext_ln34_fu_680_p1 = lshr_ln_fu_670_p4;
 
-assign zext_ln58_1_fu_867_p1 = o_2_fu_198;
+assign zext_ln58_1_fu_869_p1 = o_2_fu_200;
 
-assign zext_ln58_2_fu_936_p1 = o_3_fu_206;
+assign zext_ln58_2_fu_938_p1 = o_3_fu_208;
 
-assign zext_ln58_fu_832_p1 = o_1_fu_194;
+assign zext_ln58_fu_834_p1 = o_1_fu_196;
 
 always @ (posedge ap_clk) begin
-    select_ln18_3_reg_1020[0] <= 1'b0;
-    empty_71_reg_1156[2:0] <= 3'b000;
+    select_ln18_3_reg_1022[0] <= 1'b0;
+    empty_71_reg_1158[2:0] <= 3'b000;
 end
 
 endmodule //lenet_tail_classify_tail

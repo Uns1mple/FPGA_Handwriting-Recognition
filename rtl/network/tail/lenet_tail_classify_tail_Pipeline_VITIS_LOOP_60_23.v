@@ -34,7 +34,7 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-input  [9:0] sext_ln59_1;
+input  [10:0] sext_ln59_1;
 output  [6:0] f2_address0;
 output   f2_ce0;
 output   f2_we0;
@@ -495,7 +495,7 @@ assign f2_d0 = ((or_ln9_fu_248_p2[0:0] == 1'b1) ? select_ln9_fu_240_p3 : trunc_l
 
 assign fc2_w_address0 = zext_ln62_fu_175_p1;
 
-assign grp_fu_273_p1 = 37'd28035;
+assign grp_fu_273_p1 = 37'd26150;
 
 assign grp_fu_273_p2 = 37'd4194304;
 

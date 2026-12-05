@@ -1,13 +1,13 @@
-# v2.0.0 实板验证
+# v2.1.0 实板记录
 
-2026-12-03，将本版 `prebuilt/lcd_top.bit` 与配套 `lcd_top.ltx` 经 JTAG 加载至领航者 XC7Z020。相机继续运行原 CAM6D 固件。LCD 读得 ID 7084，完整 SPI 事务实测为 20,736 位。
+2026-12-05，在领航者 XC7Z020 上经 JTAG 加载本版 bit/ltx。CAM6D 相机固件保留，LCD ID 为 7084。ILA 单独触发到一笔 20,736 位的完整 SPI 事务。
 
-| ILA 快照 | 有效包 | 完整相机帧 | LCD 换帧 | 该快照分类 |
-|---:|---:|---:|---:|---:|
-| 0 | 660 | 11 | 10 | 3 |
-| 1 | 943 | 15 | 15 | 3 |
-| 2 | 1,225 | 20 | 20 | 3 |
+| 快照 | 完整相机帧 | 换帧 | 有效包 | 框左上角分箱（像素） | 显示 |
+|---:|---:|---:|---:|---|---|
+| 0 | 12 | 12 | 724 | (16, 80) | 5 |
+| 1 | 17 | 16 | 1020 | (16, 64) | 3 |
+| 2 | 21 | 21 | 1301 | (48, 48) | 1 |
 
-三份快照的坏包、负载 CRC 错误、SPI abort、timeout 和 READY 中途下降计数均为零。抓取时没有输入真实标签。初版实屏试用中，用户反馈 4、5 有时被判成 3 或 4。发布版针对小手势与偏心取景重新训练。用户复测确认 4、5 有改善，但仍偶尔判错。离线对照见[模型报告](model.md)。
+这些快照用于核对链路、帧交换和跟踪状态。分箱以 16 像素为单位，实际框以 8 像素为单位。用户在实屏确认，将手从左往右移动时黄框跟随，手移出画面后黄框消失。
 
-[板上摘要和镜像指纹](baseline/board_capture.json) · [完整 SPI 包的 ILA CSV](baseline/full_packet.csv) · [复现记录](reproduction.md) · [旧数字版证据](https://github.com/Uns1mple/FPGA_Handwriting-Recognition/tree/v1.0.0/evidence)
+[实板摘要和镜像 SHA-256](baseline/board_capture.json) · [完整事务 CSV](baseline/full_packet.csv) · [复现结果](reproduction.md) · [模型评估](model.md)

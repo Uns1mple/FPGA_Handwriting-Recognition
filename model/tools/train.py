@@ -14,6 +14,7 @@ from torch import nn
 
 from gesture_input import roi_input, synthetic_hand
 from int_reference import NAMES, integers
+from tracking_reference import hand_box, hand_crop
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDERS = ("train", "validation", "test")
@@ -76,6 +77,29 @@ def sample(split, repeats, rng):
     return np.stack(images), labels
 
 
+def tracking_samples(split, placements, rng=None):
+    images, labels, valid = [], [], []
+    for size, x, y in placements:
+        for image, label in split:
+            if rng is not None:
+                size = rng.randint(72, 156)
+                x_limit, y_limit = 320-size, 240-size
+                x = rng.choice((0, x_limit)) if rng.random() < 0.30 else rng.randrange(x_limit+1)
+                y = y_limit if rng.random() < 0.40 else rng.randrange(y_limit+1)
+                if rng.random() < 0.5:
+                    image = ImageOps.mirror(image)
+                image = reframe(image, 1, 0, 0, rng.uniform(-10, 10))
+            level = 220 if rng is None else rng.randint(180, 240)
+            scene = np.full((240, 320, 3), level, dtype=np.uint8)
+            scene[y:y+size, x:x+size] = image.resize((size, size), Image.Resampling.BILINEAR)
+            box = hand_box(scene)
+            raw, _, span = roi_input(hand_crop(scene, box)) if box else (np.zeros((28, 28), np.uint8), None, 0)
+            images.append(raw)
+            labels.append(label)
+            valid.append(span >= 32)
+    return np.stack(images), np.asarray(labels, dtype=np.int64), np.asarray(valid)
+
+
 def predict(model, data):
     device = next(model.parameters()).device
     with torch.no_grad():
@@ -112,7 +136,7 @@ def declaration(name, values, dtype):
     return f"static const {dtype} {name}[{len(flat)}] = {{\n" + ",\n".join(rows) + "\n};\n"
 
 
-def run(root, out, epochs, device):
+def run(root, out, epochs, device, tracking):
     seed = 7020
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     torch.manual_seed(seed)
@@ -123,13 +147,26 @@ def run(root, out, epochs, device):
     counts = {name: np.bincount([label for _, label in rows], minlength=6).tolist()
               for name, rows in splits.items()}
     print("Split counts by label:", counts, flush=True)
-    raw_train, y_train = sample(splits["train"], 16, rng)
     raw_val, y_val = sample(splits["validation"], 0, rng)
-    val_transforms = [(1.0, 0, 0), (0.60, 0, 0), (0.80, -13, 10), (0.80, 13, -10)]
-    variants = [roi_input(reframe(image, *transform))[0] for transform in val_transforms
-                for image, _ in splits["validation"]]
-    val_framed = np.concatenate((raw_val, variants))
-    labels_framed = np.tile(y_val, 1 + len(val_transforms))
+    if tracking:
+        raw_train, y_train, training_valid = tracking_samples(splits["train"], [(0, 0, 0)] * 12, rng)
+        fixed_train, fixed_labels = sample(splits["train"], 5, rng)
+        raw_train = np.concatenate((raw_train[training_valid], fixed_train))
+        y_train = np.concatenate((y_train[training_valid], fixed_labels))
+        val_framed, labels_framed, validation_valid = tracking_samples(
+            splits["validation"], [(94, 26, 34), (127, 181, 18), (76, 127, 148),
+                                   (147, 21, 93), (137, 183, 103), (148, 0, 92)])
+        val_framed = np.concatenate((val_framed, raw_val))
+        labels_framed = np.concatenate((labels_framed, y_val))
+        validation_valid = np.concatenate((validation_valid, np.ones(len(raw_val), dtype=bool)))
+    else:
+        raw_train, y_train = sample(splits["train"], 16, rng)
+        val_transforms = [(1.0, 0, 0), (0.60, 0, 0), (0.80, -13, 10), (0.80, 13, -10)]
+        variants = [roi_input(reframe(image, *transform))[0] for transform in val_transforms
+                    for image, _ in splits["validation"]]
+        val_framed = np.concatenate((raw_val, variants))
+        labels_framed = np.tile(y_val, 1 + len(val_transforms))
+        validation_valid = np.ones(len(labels_framed), dtype=bool)
     data = tensor(raw_train).to(device)
     labels = torch.from_numpy(y_train).to(device)
     model = LeNet().to(device)
@@ -145,7 +182,7 @@ def run(root, out, epochs, device):
             optimizer.step()
         scheduler.step()
         model.eval()
-        val = int((predict(model, val_framed) == labels_framed).sum())
+        val = int(((predict(model, val_framed) == labels_framed) & validation_valid).sum())
         if val > best:
             best = val
             best_state = {key: value.clone() for key, value in model.state_dict().items()}
@@ -177,15 +214,19 @@ def run(root, out, epochs, device):
                        f"#define {name}_M {mult}\n#define {name}_S {shift}\n"])
         quant.append(dict(layer=name, scale_w=sw, scale_in=scales[i], scale_out=scales[i+1],
                           multiplier=mult, shift=shift))
-    raw_test, y_test = sample(splits["test"], 0, rng)
+    test_placements = [(112, 15, 65), (112, 192, 55), (84, 208, 90), (140, 180, 100)]
+    if tracking:
+        raw_test, y_test, test_valid = tracking_samples(splits["test"], test_placements)
+    else:
+        raw_test, y_test = sample(splits["test"], 0, rng)
+        test_valid = np.asarray([roi_input(image)[2] >= 32 for image, _ in splits["test"]])
     fp32 = predict(model, raw_test)
     scores = np.concatenate([integers(batch, params) for batch in np.array_split(raw_test, 12)])
     predicted = scores.argmax(1)
     matrix = np.zeros((6, 6), dtype=int)
     np.add.at(matrix, (y_test, predicted), 1)
-    blank = sum(roi_input(image)[2] < 32 for image, _ in splits["test"])
-    gated = sum(int(label == pred) and roi_input(image)[2] >= 32
-                for (image, label), pred in zip(splits["test"], predicted))
+    blank = int((~test_valid).sum())
+    gated = int(((predicted == y_test) & test_valid).sum())
     report = dict(seed=seed, epochs=epochs, device=device, torch=torch.__version__, numpy=np.__version__,
                   dataset_sha256=digest, split_counts=counts,
                   validation_correct=int((predict(model, raw_val) == y_val).sum()),
@@ -193,6 +234,9 @@ def run(root, out, epochs, device):
                   test_count=len(y_test), fp32_correct=int((fp32 == y_test).sum()),
                   int8_correct=int((predicted == y_test).sum()), int8_with_contrast_correct=gated,
                   test_low_contrast=blank, int8_confusion=matrix.tolist(), quant=quant)
+    if tracking:
+        counts = ((predicted == y_test) & test_valid).reshape(len(test_placements), -1).sum(1)
+        report.update(tracking=True, test_placements=test_placements, correct_per_placement=counts.tolist())
     print(json.dumps(report, indent=2), flush=True)
 
     out.mkdir(parents=True, exist_ok=True)
@@ -227,7 +271,8 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, default=ROOT / "generated")
     parser.add_argument("--epochs", type=int, default=35)
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
+    parser.add_argument("--tracking", action="store_true", help="Train on crops from the full-frame tracker")
     args = parser.parse_args()
     if args.epochs < 1:
         parser.error("epochs must be positive")
-    run(args.dataset, args.out, args.epochs, args.device)
+    run(args.dataset, args.out, args.epochs, args.device, args.tracking)

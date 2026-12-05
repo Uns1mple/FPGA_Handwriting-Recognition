@@ -27,7 +27,7 @@ python scripts\sim.py
 build.cmd
 ```
 
-1. 测试使用两幅合成手势场景和一幅低对比度场景。XSim 读取 [sources.list](../sources.list)，另加工具自带的 glbl 和测试用 ILA 替身。在 `build/sim/live.log` 查找 `TEST_PASS: 3 camera frames`。Python 随后检查三个实际扫描出的字符图像并输出 `TEST_PASS: LCD capture and all 3 displayed result glyphs`。仿真从解包器输入注入，实板 SPI 电气链路以 ILA 验证。
+1. 测试使用左侧手势、贴右下边缘的手势、以及带高对比背景的无手场景。校验框的位置、背景干扰下的主候选、逐像素预览、离场后清框和横杠。XSim 读取 [sources.list](../sources.list)，另加工具自带的 glbl 和测试用 ILA 替身。在 `build/sim/live.log` 查找 `TEST_PASS: 3 camera frames`。Python 随后检查三个实际扫描出的字符图像并输出 `TEST_PASS: LCD capture and all 3 displayed result glyphs`。仿真从解包器输入注入，实板 SPI 电气链路以 ILA 验证。
 2. Vivado 从同一份清单读取 RTL、头文件目录、ROM 和约束。build.cmd 先校验随仓库提供的 Vivado 2022.2 单 ILA 调试核缓存，展开至本机 build/ip_cache，避免 Windows 另起调试核综合进程。缓存仅包含 dbg_hub 的工具生成文件，来自已验证的相机链路构建。每次重新创建可丢弃的工程，由同一进程完成综合、布局布线和写 bit。输出写入 `output/`。成功时有 `BUILD_PASS:`、bit/ltx、时序和 DRC 报告。对比 `spi_input_setup.rpt` 与 `spi_input_hold.rpt` 里的 MISO 路径。
 3. 如需在板上验收新输出，使用下列命令。产物与采集均按选择项区分；可随时用 `board.cmd program prebuilt` 恢复发布基线。
 
@@ -51,12 +51,12 @@ arduino-cli compile --fqbn esp32:esp32:esp32cam firmware\esp32_spi_camera_stage6
 
 ## 重训 0–5 手势
 
-训练数据在本地，仓库内含当前训练完成的 INT8 权重和预生成 RTL。重训使用名为 0、1、2、3、4、5 的六个 JPEG 子目录。脚本按这批照片的 EXIF 日期留出验证和测试。采集新一批照片时，需要先为它设定独立的分组策略，再更新脚本的日期配置。训练使用与板端一致的 RGB565、ROI 池化、亮暗极性和四档量化。代码只从训练分组抽样做量化校准，依据验证分组选择模型，最后计算测试指标。
+训练数据在本地，仓库内含当前训练完成的 INT8 权重和预生成 RTL。重训使用名为 0、1、2、3、4、5 的六个 JPEG 子目录。脚本按这批照片的 EXIF 日期留出验证和测试。采集新一批照片时，需要先为它设定独立的分组策略，再更新脚本的日期配置。训练使用与板端一致的 RGB565、ROI 池化、亮暗极性和四档量化。代码用固定框和跟踪裁剪的训练样本共同训练，只从训练分组抽样做量化校准，依据验证分组选择模型，最后计算测试指标。
 
 安装 Python（PyTorch、NumPy、Pillow）和 Vitis HLS 2022.2。以下命令在仓库根目录的 cmd.exe 执行：
 
 ```bat
-python model\tools\train.py --dataset D:\Dataset\Hand --device cpu --out build\gesture-model
+python model\tools\train.py --dataset D:\Dataset\Hand --device cpu --tracking --out build\gesture-model
 ```
 
 若当前 PyTorch 可使用 CUDA，把参数改为 `--device cuda`。检查 `build/gesture-model/metrics.json` 后，将该目录里同一轮生成的文件复制到 `model/generated/`，再执行：
@@ -80,7 +80,9 @@ python scripts\verify_board.py --image rebuilt
 | JTAG 找不到目标 | Hardware Manager / cable 驱动，脚本要求连接一个目标且有一个 XC7Z020；bit 与 LTX 使用同一组 |
 | LCD 有静态画面但不更新 | ESP32 115200 串口 CAM6D 输出、READY、完整事务 20,736 位，随后查 frame_count 和 swap_count 增量 |
 | 收帧增长但屏幕停住 | 依次查推理完成、换帧请求、LCD 帧起点及确认，见[时序说明](architecture.md) |
-| 右侧一直显示横杠 | 检查左侧框内手势与背景的对比度；显示有效位在 probe34[12] |
+| 左栏没有黄框 | 使用单手及哑光背景，检查手部是否过小、截断或照明使手和环境接近同色。查看 probe34[31] |
+| 有黄框但右栏显示横杠 | 检查裁剪手势与背景的明暗对比。分类有效位在 probe34[12] |
+| 黄框框到背景或脸 | 移开肤色相近的物体，保持单手、单色背景。定位以连通的肤色候选为依据 |
 | 4、5 被判成 3 或 4 | 对照左侧识别框，确认指尖没有越界，避免手过小或强背光。取景对照见[模型报告](../evidence/model.md) |
 | CRC 或短包增长 | 核对共地、引脚方向、GPIO12 启动条件和配套约束，保留完整包及 READY-dip 记录 |
 

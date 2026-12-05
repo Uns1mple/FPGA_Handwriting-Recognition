@@ -5,7 +5,8 @@ rtl rtl/camera/lcd_rgb.v
 rtl rtl/camera/spi_master_rx.v
 rtl rtl/camera/uart_rx.v
 rtl rtl/camera/uart_test_parser.v
-rtl rtl/crop_digit.v
+rtl rtl/hand_locator.v
+rtl rtl/hand_crop.v
 rtl rtl/frame_buffer_bram.v
 rtl rtl/lcd_top.v
 rtl rtl/live_lenet.v
@@ -53,7 +54,7 @@ rtl rtl/network/tail/lenet_tail_lenet_tail_Pipeline_VITIS_LOOP_11_1.v
 rtl rtl/network/tail/lenet_tail_lenet_tail_Pipeline_VITIS_LOOP_36_1_VITIS_LOOP_37_2.v
 rtl rtl/network/tail/lenet_tail_mac_muladd_22s_15ns_23ns_37_4_1.v
 rtl rtl/network/tail/lenet_tail_mac_muladd_22s_15ns_24ns_37_4_1.v
-rtl rtl/network/tail/lenet_tail_mac_muladd_23s_15ns_23ns_38_4_1.v
+rtl rtl/network/tail/lenet_tail_mac_muladd_23s_15ns_24ns_38_4_1.v
 rtl rtl/network/tail/lenet_tail_mac_muladd_24s_15ns_24ns_39_4_1.v
 rtl rtl/network/tail/lenet_tail_mac_muladd_3ns_10ns_10ns_13_4_1.v
 rtl rtl/network/tail/lenet_tail_mac_muladd_8s_8s_22s_22_4_1.v

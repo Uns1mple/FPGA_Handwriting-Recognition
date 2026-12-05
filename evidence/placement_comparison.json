@@ -1,0 +1,38 @@
+[
+  {
+    "size": 112,
+    "x": 15,
+    "y": 65,
+    "n": 324,
+    "localized_and_valid": 324,
+    "fixed_roi_weights": 269,
+    "tracking_weights": 317
+  },
+  {
+    "size": 112,
+    "x": 192,
+    "y": 55,
+    "n": 324,
+    "localized_and_valid": 324,
+    "fixed_roi_weights": 249,
+    "tracking_weights": 315
+  },
+  {
+    "size": 84,
+    "x": 208,
+    "y": 90,
+    "n": 324,
+    "localized_and_valid": 324,
+    "fixed_roi_weights": 221,
+    "tracking_weights": 314
+  },
+  {
+    "size": 140,
+    "x": 180,
+    "y": 100,
+    "n": 324,
+    "localized_and_valid": 324,
+    "fixed_roi_weights": 292,
+    "tracking_weights": 313
+  }
+]

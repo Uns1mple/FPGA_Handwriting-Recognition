@@ -11,6 +11,9 @@ if {[catch {
     }
     cd $romdir
     synth_design -top lcd_top -part xc7z020clg400-2
+    if {![llength [get_cells -hier -quiet -filter {NAME =~ network/* && REF_NAME == DSP48E1}]]} {
+        error "Expected LeNet DSP cells after synthesis"
+    }
     write_checkpoint -force [file join $out post_synth.dcp]
     opt_design
     place_design

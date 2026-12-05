@@ -20,14 +20,22 @@ def number(row,name):
     return int(matches[0],16)
 
 
+def probe_field(probes, first_bit, last_bit):
+    matches = [pin["nets"][0]["name"] for design in probes for core in design["debug_cores"]
+               for pin in core.get("pins", []) if pin["portIndex"] == 34
+               and pin["leftIndex"] == first_bit and pin["rightIndex"] == last_bit]
+    if len(matches) > 1:
+        raise ValueError(f"Ambiguous probe34[{last_bit}:{first_bit}]")
+    return matches[0] if matches else None
+
+
 def check(image, baseline):
     images = root / ("prebuilt" if image == "prebuilt" else "output")
     out = root/"evidence/baseline" if baseline else root/"output/captures"/image
     probes = json.loads((images/"lcd_top.ltx").read_text())["ltx_root"]["ltx_data"]
-    fields = [pin["nets"][0]["name"] for design in probes for core in design["debug_cores"]
-              for pin in core.get("pins", []) if pin["portIndex"] == 34
-              and pin["leftIndex"] == 8 and pin["rightIndex"] == 12]
-    if len(fields) != 1:
+    prediction = probe_field(probes, 8, 12)
+    hand_position = probe_field(probes, 22, 31)
+    if prediction is None:
         raise ValueError("Expected probe34[12:8] in selected LTX")
 
     snapshots=[]
@@ -36,8 +44,16 @@ def check(image, baseline):
         values={k:number(row,k) for k in ("lcd_id","frame_count","swap_count","completed_frame_id",
                     "image_good_count","image_bad_count","payload_crc_error_count","spi_abort_count",
                     "spi_timeout_count","spi_ready_dip_count","image_ready_sync")}
-        value=number(row,fields[0])
+        value=number(row,prediction)
         values.update(displayed_digit=value&15, display_digit_enabled=bool(value&16))
+        if hand_position is not None:
+            location = number(row,hand_position)
+            values["hand_detected"] = bool(location & 512)
+            if values["hand_detected"]:
+                x, y = ((location >> 4) & 31) * 16, (location & 15) * 16
+                if x >= 320 or y >= 240:
+                    raise ValueError(f"Invalid hand origin bin {(x, y)}")
+                values["hand_box_origin_bin_px"] = [x, y]
         if values["lcd_id"]!=0x7084 or not values["image_ready_sync"]: raise ValueError(values)
         if values["display_digit_enabled"] and values["displayed_digit"] > 5:
             raise ValueError(f"Expected a gesture label from 0 through 5: {values}")

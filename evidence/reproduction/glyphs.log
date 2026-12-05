@@ -1,4 +1,4 @@
-Synthetic scene 0 contrast 171 prediction 0
-Synthetic scene 1 contrast 170 prediction 4
-Synthetic scene 2 contrast 0 prediction 5
+Scene 0 hand (16, 71, 16, 103) contrast 100 prediction 0
+Scene 1 hand (216, 319, 112, 239) contrast 145 prediction 4
+Scene 2 no hand
 TEST_PASS: LCD capture and all 3 displayed result glyphs
